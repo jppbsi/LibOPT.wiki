@@ -168,4 +168,18 @@ void DestroySearchSpace(SearchSpace **s, int opt_id){
 </source>
 </ol>
 </ol>
+<li>Further, you need to create files '''include/bso.h''' and '''src/bso.c'''. In regard to their headers, you must do as follows:</li>
+<ol>
+<li>in file '''include/bso.h''':
+<source lang="c">
+ #ifndef _OPT_H_
+ #define _OPT_H_
+ ... /* >>> YOUR NEW CODE HERE <<< */
+ #endif
+</source>
+<li>in file '''src/bso.c''':
+<source lang="c">
+#include "bso.h"
+</source>
+</ol>
 </ol>
