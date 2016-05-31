@@ -87,6 +87,44 @@ void DestroyAgent(Agent **a){
 }
 </source>
 <li>At function '''CreateSearchSpace''', you should add one more ''switch'' command in order to allocate your new variable, as well as to initialize it. <u>Notice you must do that only if your new variable is an array.</u></li>
+<source lang="c">
+/* It creates a search space
+Parameters:
+m: number of agents
+n: number of decision variables
+opt_id: identifier of the optimization technique */
+SearchSpace *CreateSearchSpace(int m, int n, int opt_id){
+    SearchSpace *s = NULL;
+    
+    if((m < 1) || (n < 1) || (opt_id < 1)){
+        fprintf(stderr,"\nInvalid parameters @CreateSearchSpace.\n");
+        return NULL;
+    }
+    int i;
+    
+    s = (SearchSpace *)malloc(sizeof(SearchSpace));
+    s->m = m;
+    s->n = n;
+    
+    s->a = (Agent **)malloc(s->m*sizeof(Agent *));
+    s->a[0] = CreateAgent(s->n, opt_id);
+    if(s->a[0]){ /* Here, we verify whether opt_id is valid or not. In the latter case, function CreateAgent returns NULL. */
+        for(i = 1; i < s->m; i++)
+            s->a[i] = CreateAgent(s->n, opt_id);
+    }else{
+        free(s->a);
+        free(s);
+        return NULL;
+    }
+    
+    switch (opt_id){
+        case _BSO_:
+            /* >>> NEW VARIABLE HERE <<<*/
+            break;        
+    }
+    return s;
+}
+</source>
 </ol>
 </ol>
 </ol>
