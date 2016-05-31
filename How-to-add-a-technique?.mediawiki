@@ -158,6 +158,9 @@ void DestroySearchSpace(SearchSpace **s, int opt_id){
         case _BSO_:
             /* >>> DEALLOCATE YOUR VARIABLE HERE <<<*/
             break;        
+        default:
+            fprintf(stderr,"\nInvalid optimization identifier @DestroySearchSpace.\n");
+            break;
     }
     
     free(tmp);
