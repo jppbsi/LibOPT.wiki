@@ -1,0 +1,1 @@
+LibOPT can be easily installed by just typing _make_. However, you may find installation issues under OS X, since LibOPT uses OpenMP for parallelization purposes. If you have any problem, please let us know. However, you should try using GNU/gcc compiler, instead the one available from Xcode.
