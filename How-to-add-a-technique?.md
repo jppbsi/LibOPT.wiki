@@ -63,9 +63,9 @@ Agent *CreateAgent(int n, int opt_id){
     
     return a;
 }
-```
+```  
 
-     * At function **DestroyAgent**, you should deallocate your new variable:
+   * At function **DestroyAgent**, you should deallocate your new variable:
 
 ```C
 /* It deallocates an agent
@@ -79,7 +79,7 @@ void DestroyAgent(Agent *a){
     
     if(a->x); free(a->x);
     if(a->v); free(a->v);
-    if(a->strength); free(a->strength);
+    if(a->strength); free(a->strength); /* >>> NEW LINE HERE <<< */
     
     free(a);
 }
