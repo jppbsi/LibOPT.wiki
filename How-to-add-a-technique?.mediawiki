@@ -70,7 +70,7 @@ Agent *CreateAgent(int n, int opt_id){
 /* It deallocates an agent
 Parameters:
 a: address of the agent to be deallocated */
-void DestroyAgent(Agent **a){
+void DestroyAgent(Agent **a, int opt_id){
     Agent *tmp = NULL;
 
     tmp = *a;
@@ -80,8 +80,18 @@ void DestroyAgent(Agent **a){
     }
     
     if(tmp->x) free(tmp->x);
-    if(tmp->v) free(tmp->v);
-    if(tmp->strength) free(tmp->strength); /* >>> NEW LINE HERE <<< */
+    
+    switch (opt_id){
+        case _PSO_:
+            if(tmp->v) free(tmp->v);
+            break;
+        case _BSO_:
+            if(tmp->strength) free(tmp->strength); /* >>> DEALLOCATE YOUR VARIABLE HERE <<<*/
+            break;   
+        default:
+            fprintf(stderr,"\nInvalid optimization identifier @DestroyAgent.\n");
+            break;     
+    }
     
     free(tmp);
 }
@@ -123,6 +133,34 @@ SearchSpace *CreateSearchSpace(int m, int n, int opt_id){
             break;        
     }
     return s;
+}
+</source>
+<li>At function '''DestroySearchSpace''', you should deallocate your new variable:</li>
+<source lang="c">
+/* It deallocates a search space
+Parameters:
+s: address of the search space to be deallocated */
+void DestroySearchSpace(SearchSpace **s, int opt_id){
+    SearchSpace *tmp = NULL;
+    int i;
+    
+    tmp = *s;
+    if(!tmp){
+        fprintf(stderr,"\nSearch space not allocated @DestroySearchSpace.\n");
+        exit(-1);
+    }
+    
+    for(i = 0; i < tmp->m; i++)
+        if(tmp->a[i]) DestroyAgent(&(tmp->a[i]), opt_id);
+    free(tmp->a);
+    
+    switch (opt_id){
+        case _BSO_:
+            /* >>> DEALLOCATE YOUR VARIABLE HERE <<<*/
+            break;        
+    }
+    
+    free(tmp);
 }
 </source>
 </ol>
