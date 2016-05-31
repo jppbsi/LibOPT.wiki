@@ -182,4 +182,5 @@ void DestroySearchSpace(SearchSpace **s, int opt_id){
 #include "bso.h"
 </source>
 </ol>
+<li>Finally, you need to update '''Makefile''' in order to compile your new technique. You can just copy and paste the lines  regarding any technique that has been written already.</li>
 </ol>
