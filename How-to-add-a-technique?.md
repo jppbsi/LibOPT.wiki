@@ -20,7 +20,7 @@ typedef struct Agent_{
 ```C
 typedef struct SearchSpace_{
   int m; /* number of agents (solutions) */
-  Agent *a; /* array of agents */
+  Agent **a; /* array of pointers to agents */
   ...  
   double grass_quality; /* your new line of code */
 }SearchSpace;
@@ -84,3 +84,11 @@ void DestroyAgent(Agent *a){
     free(a);
 }
 ```
+     * At function **CreateSearchSpace**, you should add one more switch case command in order to allocate your new variable, as well as to initialize it:
+
+/* It defines the search space */
+typedef struct SearchSpace_{
+    int m; /* number of agents (solutions) */
+    int n; /* number of decision variables */
+    Agent **a; /* array of pointers to agents */
+}SearchSpace;
