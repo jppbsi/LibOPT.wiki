@@ -57,9 +57,17 @@ for (i = 0; i < s->n; i++){
 }
 </source>
 <li>To initialize the search space itself (something like to populate it).</li>
+<source lang="c" line>
+InitializeSearchSpace(s);
+</source>
 <li>To run the optimization technique.</li>
+<source lang="c" line>
+runPSO(s, Sphere);
+</source>
 <li>To deallocate memory.</li>
+<source lang="c" line>
+DestroySearchSpace(&s, _PSO_);
+</source>
 </ol>
 
-As a matter of fact, you can use in two different ways:
-1. From the source-code
+As a matter of fact, step 2 can be performed though of a '''model file'''. Therefore, instead of coding the values for each parameter in the source-code, you can specify them in a text file, and load it using the following command (this command then replaces all the code presented in step 2):
