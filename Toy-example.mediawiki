@@ -86,6 +86,5 @@ Each technique has a proper model file, although we tried to keep standards here
 -5.12 5.12 #<LB> <UB> x[1]
 </source>
 The first line contains three ''integers'': number of agents (particles), number of decision variables (dimension) and number of iterations. Therefore, in this example, we are creating a search space with 10 agents and 2 dimensions concerning PSO, which is quite the same as we did in step 2 above. <u>Notice everything right after the caracter # is considering a comment, thus not taking into account by the parser.</u>
-<br><br> The next two lines configure PSO parameters, and the last two aim at setting up the range of each decision variable. Since we have two dimensions, each line stands for one variable, say x[0] and later x[1].
-
-That's it. Simple as it should be!
+<br><br> The next two lines configure PSO parameters, and the last two lines aim at setting up the range of each decision variable. Since we have two dimensions, each line stands for one variable, say x[0] and later x[1].
+<br><br>That's it. Simple as it should be!
