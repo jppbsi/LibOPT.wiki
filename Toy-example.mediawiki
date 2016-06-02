@@ -21,7 +21,7 @@ int main(){
     s->c2 = 0.6;
     s->iterations = 10;
     
-    /* It initalizes the boundaries of decision variables */
+    /* It initalizes the boundaries of decision variables within the range [-5.12,5.12]*/
     for (i = 0; i < s->n; i++){
         s->LB[i] = -5.12;
         s->UB[i] = 5.12;
@@ -37,11 +37,25 @@ int main(){
 }
 </source>
 
-In order to get started, you need to keep in mind four steps:
+In order to get started, you need to keep in mind five steps:
 
 <ol>
-<li>To create an instance of the search space.</li>
-<li>To initialize its parameters.</li>
+<li>To create an instance of the search space: the line of code below creates a search space with 10 agents and 2 decision variables to be optimized though Particle Swarm Optimization (_PSO_ directive).</li>
+<source lang="c" line>
+s = CreateSearchSpace(10, 2, _PSO_);
+</source>
+<li>To initialize its parameters. The following lines initialize the inertia weight ''w'', ''c1'' and ''c2'' parameters, as well as the number of iterations for convergence. The loop initializes the lower and upper boundaries of each decision variable.</li>
+<source lang="c" line>
+s->w = 1.4;
+s->c1 = 1.4;
+s->c2 = 0.6;
+s->iterations = 10;
+    
+for (i = 0; i < s->n; i++){
+        s->LB[i] = -5.12;
+        s->UB[i] = 5.12;
+}
+</source>
 <li>To initialize the search space itself (something like to populate it).</li>
 <li>To run the optimization technique.</li>
 <li>To deallocate memory.</li>
