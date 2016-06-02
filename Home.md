@@ -1,6 +1,7 @@
 LibOPT is an optimization library developed in C language for the development of meta-heuristic-based techniques. Currently, we have the following techniques implemented and tested:
 
 * Particle Swarm Optimization [1]
+* Particle Swarm Optimization with Adaptive Inertia Weight [2]
 
 If you have any question, let us know. Just a quick reminder: LibOPT aims at <u>minimizing</u> functions. So, keep that in mind when designing your functions.
 
@@ -9,3 +10,4 @@ If you have any question, let us know. Just a quick reminder: LibOPT aims at <u>
 **References**
 
 [1] J. Kennedy, R. C. Eberhart and Y. Shi. Swarm Intelligence, Morgan Kaufmann Series in Artificial Intelligence, 2001.
+[2] A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimization algorithm with adaptive inertia weight, Applied Soft Computing, 11(4), pp.3658 - 3670, 2011.
