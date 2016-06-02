@@ -71,3 +71,9 @@ DestroySearchSpace(&s, _PSO_);
 </ol>
 
 As a matter of fact, step 2 can be performed though of a '''model file'''. Therefore, instead of coding the values for each parameter in the source-code, you can specify them in a text file, and load it using the following command (this command then replaces all the code presented in step 2):
+
+<source lang="c" line>
+s = ReadSearchSpaceFromFile("example_model.txt", _PSO_);
+</source>
+
+That's it. Simple as it should be!
