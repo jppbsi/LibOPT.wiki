@@ -1,2 +1,2 @@
-1. EvaluateAgent
-2. CheckModelFile
+1. EvaluateAgent (Status = to be done)
+2. CheckModelFile (Status = to be done)
