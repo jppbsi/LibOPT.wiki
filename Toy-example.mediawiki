@@ -76,4 +76,17 @@ As a matter of fact, step 2 can be performed though of a '''model file'''. There
 s = ReadSearchSpaceFromFile("example_model.txt", _PSO_);
 </source>
 
+Each technique has a proper model file, although we tried to keep standards here. For instance, let us take a look at PSO model file in '''examples/model_files/pso_model.txt''':
+
+<source lang="c" line>
+10 2 10 #<n_particles> <dimension> <max_iterations>
+1.7 1.7 # <c1> <c2>
+0.7 0.5 1.5 #<w> <w_min> <w_max>
+-5.12 5.12 #<LB> <UB> x[0]
+-5.12 5.12 #<LB> <UB> x[1]
+</source>
+The first line contains three ''integers'': number of agents (particles), number of decision variables (dimension) and number of iterations. Therefore, in this example, we are creating a search space with 10 agents and 2 dimensions concerning PSO, which is quite the same as we did in step 2 above. <u>Notice everything right after the caracter # is considering a comment, thus not taking into account by the parser.</u>
+
+
+
 That's it. Simple as it should be!
