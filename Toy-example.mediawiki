@@ -2,7 +2,7 @@ LibOPT is pretty easy to get started. In short, what you need to do is just to p
 
 For example, consider the benchmarking function ''Sphere'', available in '''examples/sphere.c'''. The source-code related to this file is displayed below:
 
-<source lang="c">
+<source lang="c" line>
  #include "opt.h"
  #include "common.h"
  #include "function.h"
