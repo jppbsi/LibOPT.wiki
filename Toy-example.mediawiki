@@ -37,5 +37,15 @@ int main(){
 }
 </source>
 
+In order to get started, you need to keep in mind four steps:
+
+<ol>
+<li>To create an instance of the search space.</li>
+<li>To initialize its parameters.</li>
+<li>To initialize the search space itself (something like to populate it).</li>
+<li>To run the optimization technique.</li>
+<li>To deallocate memory.</li>
+</ol>
+
 As a matter of fact, you can use in two different ways:
 1. From the source-code
