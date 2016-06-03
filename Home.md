@@ -6,7 +6,7 @@ LibOPT is an optimization library developed in C language for the development of
 
 If you have any question, let us know. Just a quick reminder: LibOPT aims at <u>minimizing</u> functions. So, keep that in mind when designing your functions.
 
-Developers:
+Contributors:
 
 **References**
 <br>[1] J. Kennedy, R. C. Eberhart and Y. Shi. Swarm Intelligence, Morgan Kaufmann Series in Artificial Intelligence, 2001.
