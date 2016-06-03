@@ -2,6 +2,7 @@ LibOPT is an optimization library developed in C language for the development of
 
 * Particle Swarm Optimization [1]
 * Particle Swarm Optimization with Adaptive Inertia Weight [2]
+* Bat Algorithm [3]
 
 If you have any question, let us know. Just a quick reminder: LibOPT aims at <u>minimizing</u> functions. So, keep that in mind when designing your functions.
 
