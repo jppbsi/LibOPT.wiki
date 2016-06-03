@@ -1,3 +1,5 @@
 1. EvaluateAgent (Status = to be done)
 2. CheckModelFile (Status = to be done)
 3. Benchmarking Functions (Status = being done by Gustavo)
+4. Escrever página de model file de PSO e AIWPSO (Status = being done by Papa)
+5. Testar AIWPSO com valgrind (Status = being done by Papa)
