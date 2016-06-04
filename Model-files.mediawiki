@@ -2,4 +2,14 @@ This document aims at explaining the model file used for each optimization techn
 
 Since all optimization techniques require the number of agents and decision variables, as well as the number of iterations for convergence, the first line of the model file is the very same one for all techniques implemented in LibOPT.
 
-# Particle Swarm Optimization
+# '''Particle Swarm Optimization (PSO)'''. Suppose we have the following model file:
+<source lang="c" line>
+10 2 10 #<n_particles> <dimension> <max_iterations>
+1.7 1.7 # <c1> <c2>
+0.7 0.0 0.0 #<w> <w_min> <w_max>
+-5.12 5.12 #<LB> <UB> x[0]
+-5.12 5.12 #<LB> <UB> x[1]
+</source>
+As aforementioned, the first line contains three ''integers'': number of agents (particles), number of decision variables (dimension) and number of iterations. <u>Notice everything right after the caracter # is considering a comment, thus not taking into account by the parser.</u>
+<br><br> The next two lines configure PSO parameters ''c1'' and 'c2'', and the inertia weight ''w''. Since LibOPT implements the naïve PSO, it does not employ adaptive inertia weight. Therefore, there is no need to set ''w_min'' and ''w_max''.
+<br><br>The last two lines aim at setting up the range of each decision variable. Since we have two dimensions in the example, each line stands for one variable, say x[0] and later x[1].
