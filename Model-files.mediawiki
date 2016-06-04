@@ -2,7 +2,8 @@ This document aims at explaining the model file used for each optimization techn
 
 Since all optimization techniques require the number of agents and decision variables, as well as the number of iterations for convergence, the first line of the model file is the very same one for all techniques implemented in LibOPT.
 
-# '''Particle Swarm Optimization (PSO)'''. Suppose we have the following model file:
+<ol>
+<li>'''Particle Swarm Optimization (PSO)'''. Suppose we have the following model file:</li>
 <source lang="c" line>
 10 2 10 #<n_particles> <dimension> <max_iterations>
 1.7 1.7 # <c1> <c2>
@@ -12,9 +13,9 @@ Since all optimization techniques require the number of agents and decision vari
 </source>
 As aforementioned, the first line contains three ''integers'': number of agents (particles), number of decision variables (dimension) and number of iterations. <u>Notice everything right after the caracter # is considering a comment, thus not taking into account by the parser.</u>
 <br><br> The next two lines configure PSO parameters ''c1'' and 'c2'', and the inertia weight ''w''. Since LibOPT implements the naïve PSO, it does not employ adaptive inertia weight. Therefore, there is no need to set ''w_min'' and ''w_max''.
-<br><br>The last two lines aim at setting up the range of each decision variable. Since we have two dimensions in the example, each line stands for one variable, say x[0] and later x[1].
+<br><br>The last two lines aim at setting up the range of each decision variable. Since we have two dimensions in the example, each line stands for one variable, say x[0] and later x[1].<br><br>
 
-# '''Particle Swarm Optimization with Adaptive Inertia Weight (AIWPSO)'''. We can use the above example with a minor modification:
+<li>'''Particle Swarm Optimization with Adaptive Inertia Weight (AIWPSO)'''. We can use the above example with a minor modification:</li>
 <source lang="c" line>
 10 2 10 #<n_particles> <dimension> <max_iterations>
 1.7 1.7 # <c1> <c2>
@@ -22,4 +23,14 @@ As aforementioned, the first line contains three ''integers'': number of agents 
 -5.12 5.12 #<LB> <UB> x[0]
 -5.12 5.12 #<LB> <UB> x[1]
 </source>
-Now, we have set ''w_min'' and ''w_max'' parameters, which is the main modification regarding PSO and AIWPSO model files.
+Now, we have set ''w_min'' and ''w_max'' parameters, which is the main modification regarding PSO and AIWPSO model files.<br><br>
+<li>'''Bat Algorithm (BA)'''. Suppose we have a similar model file:</li>
+<source lang="c" line>
+10 2 10 #<n_particles> <dimension> <max_iterations>
+0.0 2.0 # <f_min> <fmax>
+0.5 0.5 #<A> <r>
+-5.12 5.12 #<LB> <UB> x[0]
+-5.12 5.12 #<LB> <UB> x[1]
+</source>
+</ol>
+Now, we need to set up the minimum and maximum frequency ranges, say that ''f_min'' and ''f_max'', respectively, as well as the loudness ''A'' and the pulse rate ''r''.
