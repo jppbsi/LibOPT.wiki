@@ -9,3 +9,5 @@ LibOPT implements the following benchmarking functions:
 Notice the functions are implemented in **src/function.c**. Examples can be found in **examples/**.
 
 **References**
+
+<br>[1] Dixon, L. C. W., & Szego, G. P. (1978). The global optimization problem: an introduction. Towards global optimization, 2, 1-15.
