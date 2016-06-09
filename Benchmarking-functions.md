@@ -8,5 +8,5 @@ LibOPT implements the following benchmarking functions:
 
 Notice that the functions are implemented in **src/function.c**. Examples can be found in **examples/**. Also, note that we have used the following paper as reference for implementing our functions:
 
-Momin Jamil and Xin-She Yang, A literature survey of benchmark functions for global optimization problems, **____Int.  Journal of Mathematical Modelling and Numerical Optimisation____**, Vol. 4, No. 2, pp. 150–194 (2013).
+Momin Jamil and Xin-She Yang, A literature survey of benchmark functions for global optimization problems, _Int.  Journal of Mathematical Modelling and Numerical Optimisation_, Vol. 4, No. 2, pp. 150–194 (2013).
 DOI: 10.1504/IJMMNO.2013.055204
