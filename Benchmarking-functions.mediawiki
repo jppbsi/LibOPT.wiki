@@ -3,20 +3,20 @@ LibOPT implements the following benchmarking functions:
 * '''1st Ackley''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-35,35].
 * '''2nd Ackley''': minimum at f(x*) = -200 at x* = (0, 0) within domain [-32,32].
 * '''3rd Ackley''': minimum at f(x*) = -219.1418 at x* = (0, -0.4) within domain [-32,32].
-* '''Adjiman''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''1st Alpine''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''2nd Alpine''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Bartels Conn''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Beale''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''2-D Biggs Exponential''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''3-D Biggs Exponential''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''4-D Biggs Exponential''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''5-D Biggs Exponential''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''6-D Biggs Exponential''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Bird''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''1st Bohachevsky''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''2nd Bohachevsky''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''3rd Bohachevsky''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Adjiman''': minimum at f(x*) = -2.02181 at x* = (2, 0.10578) within domain [-1,2] for x_0 and [-1,1] for x_1.
+* '''1st Alpine''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-10,10].
+* '''2nd Alpine''': minimum at f(x*) = 2.808^n at x* = (7.917, ..., 7.917) within domain [0,10].
+* '''Bartels Conn''': minimum at f(x*) = 1 at x* = (0, 0) within domain [-500,500].
+* '''Beale''': minimum at f(x*) = 0 at x* = (3, 0.5) within domain [-4.5,4.5].
+* '''2-D Biggs Exponential''': minimum at f(x*) = 0 at x* = (1, 10) within domain [0,20].
+* '''3-D Biggs Exponential''': minimum at f(x*) = 0 at x* = (1, 10, 5) within domain [0,20].
+* '''4-D Biggs Exponential''': minimum at f(x*) = 0 at x* = (1, 10, 1, 5) within domain [0,20].
+* '''5-D Biggs Exponential''': minimum at f(x*) = 0 at x* = (1, 10, 1, 5, 4) within domain [0,20].
+* '''6-D Biggs Exponential''': minimum at f(x*) = 0 at x* = (1, 10, 1, 5, 4, 3) within domain [0,20].
+* '''Bird''': minimum at f(x*) = -106.764537 at x* = (4,70104, 3.15294) or (-1.58214, -3.13024) within domain [-2PI,2PI].
+* '''1st Bohachevsky''': minimum at f(x*) = 0 at x* = (0, 0) within domain [-100,100].
+* '''2nd Bohachevsky''': minimum at f(x*) = 0 at x* = (0, 0) within domain [-100,100].
+* '''3rd Bohachevsky''': minimum at f(x*) = 0 at x* = (0, 0) within domain [-100,100].
 * '''Booth''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Box-Betts Quadratic Sum''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Brent''': minimum at f(x*) = 0 at x* = () within domain [,].
