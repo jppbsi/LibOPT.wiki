@@ -46,7 +46,6 @@ LibOPT implements the following benchmarking functions:
 * '''Freudenstein Roth''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Giunta''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Goldstein-Price''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Gramacy & Lee (2012)''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Griewank''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Gulf Research Problem''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Hansen''': minimum at f(x*) = 0 at x* = () within domain [,].
