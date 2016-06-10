@@ -53,7 +53,6 @@ LibOPT implements the following benchmarking functions:
 * '''Hosaki''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Jennrick-Sampson''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Keane''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Langermann''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Leon''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Levy''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''13th Levy''': minimum at f(x*) = 0 at x* = () within domain [,].
