@@ -133,10 +133,6 @@ LibOPT implements the following benchmarking functions:
 * '''Trigonometric 1''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Trigonometric 2''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Tripod''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Ursem 1''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Ursem 3''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Ursem 4''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Ursem Waves''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Venter Sobiezcczanski-Sobieski''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Watson''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Wayburn Seader 1''': minimum at f(x*) = 0 at x* = () within domain [,].
@@ -144,8 +140,6 @@ LibOPT implements the following benchmarking functions:
 * '''Wayburn Seader 3''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Wavy''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Weierstrass''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Whitley''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Wolfe''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Xin-She Yang 1''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Xin-She Yang 2''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Xin-She Yang 3''': minimum at f(x*) = 0 at x* = () within domain [,].
