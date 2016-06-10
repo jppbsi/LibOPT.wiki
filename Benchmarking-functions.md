@@ -6,8 +6,8 @@ LibOPT implements the following benchmarking functions:
 * **Sixth Bukin's Function**: minimum at <math>f(x) = 0 at x = (-10, 1)</math>.
 * **Cross-in-Tray Function**: minimum at <math>f(x) = -2.06261 at x = (1.3491, -1.3491), (1.3491, 1.3491), (-1.3491, 1.3491) and (-1.3491, -1.3491)</math>.
 
-Notice that the functions are implemented in **src/function.c** and that examples can be found in **examples/**.
+Notice that the functions are implemented in **src/function.c** and examples can be found in **examples/**.
 
-Also, note that we have used the following paper as reference for implementing our functions:
+Also, note that we have used the following paper as reference for implementing our functions. Be aware that we have fixed all the little mistakes that could be found:
 
 [1] Momin Jamil and Xin-She Yang, A literature survey of benchmark functions for global optimization problems, _Int.  Journal of Mathematical Modelling and Numerical Optimisation_, Vol. 4, No. 2, pp. 150–194 (2013).
