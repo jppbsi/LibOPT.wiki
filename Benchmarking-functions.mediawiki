@@ -3,6 +3,156 @@ LibOPT implements the following benchmarking functions:
 * '''1st Ackley's''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-35,35].
 * '''2nd Ackley's''': minimum at f(x*) = -200 at x* = (0, 0) within domain [-32,32].
 * '''3rd Ackley's''': minimum at f(x*) = -219.1418 at x* = (0, -0.4) within domain [-32,32].
+* '''Adjiman's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''1st Alpine's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''2nd Alpine's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Bartels' Conn ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Beale's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''2-D Biggs' Exponential ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''3-D Biggs' Exponential ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''4-D Biggs' Exponential ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''5-D Biggs' Exponential ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''6-D Biggs' Exponential ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Bird's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''1st Bohachevsky's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''2nd Bohachevsky's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''3rd Bohachevsky's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Booth's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Box-Betts Quadratic Sum ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Brent's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Brown's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''2nd Bukin's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''4th Bukin's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''6th Bukin's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Three-Hump Camel ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Six-Hump Camel ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Chen's Bird ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Chen's V ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Chichinadze's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Chung Reynolds' ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Colville's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Cross-in-Tray ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Csendes' ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Cube's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Damavandi's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Deckkers-Aarts' ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Dixon's-Price ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Easom's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''El-Attar-Vidyasagar-Dutta's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Egg Crate ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Egg Holder ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Exponential ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''2-D Exponential ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Freudenstein's Roth ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Giunta's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Goldstein's-Price ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Gramacy & Lee's (2012) ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Griewank's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Gulf's Research problem*/
+* '''Hansen's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Hartmann's 3-D ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Hartmann's 6-D ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Helical Valley ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Himmelblau's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Hosaki's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Jennrick's-Sampson ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Keane's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Langermann's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Leon's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Levy's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''13th Levy's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Matyas' ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''McCormick's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Miele's Cantrell ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''1st Mishra ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''2nd Mishra ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''3rd Mishra ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''4th Mishra ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''5th Mishra ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''6th Mishra ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''7th Mishra ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''8th Mishra ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''9th Mishra ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''10th Mishra ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''11st Mishra ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Parsopoulos' ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Pen Holder ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Pathological ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Paviani's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Pintér's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Periodic ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''1st Powell's Singular ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''2nd Powell's Singular ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Powell's Sum ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''1st Price's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''2nd Price's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''3rd Price's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''4th Price's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Qing's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Quadratic ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Quartic ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Quintic ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Rana's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Rastrigin's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Ripple 1 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Ripple 25 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Rosenbrock's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Rosenbrock's Modified ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Rotated Ellipsoid 1 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Rotated Ellipsoid 2 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Rump's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Salomon's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Sargan's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''1st Schaffer's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''2nd Schaffer's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''3rd Schaffer's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''4th Schaffer's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Schmidt's Vetters ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Schumer's Steiglitz ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Schewefel's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''1st Shubert's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''3rd Shubert's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''4th Shubert's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Sphere's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Step 1 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Step 2 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Step 3''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Stepint's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Streched V Sine Wave ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Sum of Different Powers ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Sum Squares ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Styblinski's-Tang ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''1st Holder's Table ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''2nd Holder's Table ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Carrom's Table ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Testtube's Holder ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Trecanni's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Trid 6 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Trid 10 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Trefethen's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Trigonometric 1 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Trigonometric 2 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Tripod's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Ursem 1 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Ursem 3 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Ursem 4 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Ursem Waves ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Venter's Sobiezcczanski-Sobieski ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Watson's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Wayburn Seader 1 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Wayburn Seader 2 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Wayburn Seader 3 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Wavy's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Weierstrass' ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Whitley's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Wolfe's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Xin-She Yang's 1 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Xin-She Yang's 2 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Xin-She Yang's 3 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Xin-She Yang's 4 ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Zakharov's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Zettl's ''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Zirilli's ''': minimum at f(x*) = 0 at x* = () within domain [,].
 
 Notice that the functions are implemented in '''src/function.c''' and examples can be found in '''examples/'''.
 
