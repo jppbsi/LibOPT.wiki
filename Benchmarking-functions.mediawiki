@@ -48,9 +48,6 @@ LibOPT implements the following benchmarking functions:
 * '''Goldstein-Price''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Griewank''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Gulf Research Problem''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Hansen''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Hartmann 3-D''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Hartmann 6-D''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Helical Valley''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Himmelblau''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Hosaki''': minimum at f(x*) = 0 at x* = () within domain [,].
