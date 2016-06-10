@@ -1,6 +1,8 @@
 LibOPT implements the following benchmarking functions:
 
 * '''1st Ackley's''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-35,35].
+* '''2nd Ackley's''': minimum at f(x*) = -200 at x* = (0, ..., 0) within domain [-32,32].
+* '''3rd Ackley's''': minimum at f(x*) = -219.1418 at x* = (0, ..., 0) within domain [-32,32].
 
 Notice that the functions are implemented in '''src/function.c''' and examples can be found in '''examples/'''.
 
