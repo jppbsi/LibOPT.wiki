@@ -139,7 +139,6 @@ LibOPT implements the following benchmarking functions:
 * '''Wayburn Seader 2''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Wayburn Seader 3''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Wavy''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Weierstrass''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Xin-She Yang 1''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Xin-She Yang 2''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Xin-She Yang 3''': minimum at f(x*) = 0 at x* = () within domain [,].
