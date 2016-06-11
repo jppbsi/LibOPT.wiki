@@ -17,23 +17,23 @@ LibOPT implements the following benchmarking functions:
 * '''1st Bohachevsky''': minimum at f(x*) = 0 at x* = (0, 0) within domain [-100,100].
 * '''2nd Bohachevsky''': minimum at f(x*) = 0 at x* = (0, 0) within domain [-100,100].
 * '''3rd Bohachevsky''': minimum at f(x*) = 0 at x* = (0, 0) within domain [-100,100].
-* '''Booth''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Box-Betts Quadratic Sum''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Brent''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Brown''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''2nd Bukin''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''4th Bukin''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''6th Bukin''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Three-Hump Camel''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Six-Hump Camel''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Chen Bird''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Chen V''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Chichinadze''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Chung Reynolds''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Colville''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Cross-in-Tray''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Csendes''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Cube''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Booth''': minimum at f(x*) = 0 at x* = (1, 3) within domain [-10,10].
+* '''Box-Betts Quadratic Sum''': minimum at f(x*) = 0 at x* = (1, 10, 1) within domain [0.9,1.2] for x_0, [9,11.2] for x_1 and [0.9,1.2] for x_2.
+* '''Brent''': minimum at f(x*) = 0 at x* = (10, 10) within domain [-10,10].
+* '''Brown''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-1,4].
+* '''2nd Bukin''': minimum at f(x*) = 0 at x* = (-10, 0) within domain [-15,-5] for x_0 and [-3,3] for x_1.
+* '''4th Bukin''': minimum at f(x*) = 0 at x* = (-10, 0) within domain [-15,-5] for x_0 and [-3,3] for x_1.
+* '''6th Bukin''': minimum at f(x*) = 0 at x* = (-10, 1) within domain [-15,-5] for x_0 and [-3,3] for x_1.
+* '''Three-Hump Camel''': minimum at f(x*) = 0 at x* = (0, 0) within domain [-5,5].
+* '''Six-Hump Camel''': minimum at f(x*) = -1.0316 at x* = (-0.0898, 0.7126) or (0.0898, -0.7126) within domain [-5,5].
+* '''Chen Bird''': minimum at f(x*) = -2000 at x* = (-7/18, -13/18) within domain [-500,500].
+* '''Chen V''': minimum at f(x*) = -2000 at x* = (-0.38889, 0.72222) within domain [-500,500].
+* '''Chichinadze''': minimum at f(x*) = -43.3159 at x* = (5.90133, 0.5) within domain [-30,30].
+* '''Chung Reynolds''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-100,100].
+* '''Colville''': minimum at f(x*) = 0 at x* = (1, 1, 1, 1) within domain [-10,10].
+* '''Cross-in-Tray''': minimum at f(x*) = -2.06261 at x* = (1.3494, -1.3494), (1.3494, 1.3494), (-1.3494, 1.3494) or (-1.3494, -1.3494) within domain [-10,10].
+* '''Csendes''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-1,1].
+* '''Cube''': minimum at f(x*) = 0 at x* = (-1, 1) within domain [-10,10].
 * '''Damavandi''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Deckkers-Aarts''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Dixon-Price''': minimum at f(x*) = 0 at x* = () within domain [,].
