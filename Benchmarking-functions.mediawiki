@@ -79,7 +79,6 @@ LibOPT implements the following benchmarking functions:
 * '''Rotated Ellipsoid 2''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Rump''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Salomon''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Sargan''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''1st Schaffer''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''2nd Schaffer''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''3rd Schaffer''': minimum at f(x*) = 0 at x* = () within domain [,].
