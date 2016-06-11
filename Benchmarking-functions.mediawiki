@@ -99,7 +99,6 @@ LibOPT implements the following benchmarking functions:
 * '''Trefethen''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Trigonometric 1''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Trigonometric 2''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Tripod''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Venter Sobiezcczanski-Sobieski''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Watson''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Wayburn Seader 1''': minimum at f(x*) = 0 at x* = () within domain [,].
