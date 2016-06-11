@@ -96,8 +96,6 @@ LibOPT implements the following benchmarking functions:
 * '''Carrom Table''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Testtube Holder''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Trecanni''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Trid 6''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Trid 10''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Trefethen''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Trigonometric 1''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Trigonometric 2''': minimum at f(x*) = 0 at x* = () within domain [,].
