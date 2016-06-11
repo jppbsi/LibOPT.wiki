@@ -75,7 +75,6 @@ LibOPT implements the following benchmarking functions:
 * '''Quintic''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Rastrigin''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Rosenbrock''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Rosenbrock Modified''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Rotated Ellipsoid 1''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Rotated Ellipsoid 2''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Rump''': minimum at f(x*) = 0 at x* = () within domain [,].
