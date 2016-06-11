@@ -59,8 +59,6 @@ LibOPT implements the following benchmarking functions:
 * '''Matyas''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''McCormick''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Miele Cantrell''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''1st Mishra''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''2nd Mishra''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''3rd Mishra''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''4th Mishra''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''5th Mishra''': minimum at f(x*) = 0 at x* = () within domain [,].
