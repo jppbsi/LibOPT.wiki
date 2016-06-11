@@ -64,8 +64,6 @@ LibOPT implements the following benchmarking functions:
 * '''Pathological''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Paviani''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Periodic''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''1st Powell Singular''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''2nd Powell Singular''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Powell Sum''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''1st Price''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''2nd Price''': minimum at f(x*) = 0 at x* = () within domain [,].
