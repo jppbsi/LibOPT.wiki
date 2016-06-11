@@ -86,9 +86,6 @@ LibOPT implements the following benchmarking functions:
 * '''Schmidt Vetters''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Schumer Steiglitz''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Schewefel''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''1st Shubert''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''3rd Shubert''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''4th Shubert''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Sphere''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Step 1''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Step 2''': minimum at f(x*) = 0 at x* = () within domain [,].
