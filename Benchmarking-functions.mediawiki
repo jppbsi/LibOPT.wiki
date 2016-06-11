@@ -87,10 +87,6 @@ LibOPT implements the following benchmarking functions:
 * '''Schumer Steiglitz''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Schewefel''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Sphere''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Step 1''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Step 2''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Step 3''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Stepint''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Streched V Sine Wave''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Sum of Different Powers''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Sum Squares''': minimum at f(x*) = 0 at x* = () within domain [,].
