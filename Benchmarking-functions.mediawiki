@@ -97,21 +97,21 @@ LibOPT implements the following benchmarking functions:
 * '''Testtube Holder''': minimum at f(x*) = -10.872300 at x* = (+-PI/2, 0) within domain [-10,10].
 * '''Trecanni''': minimum at f(x*) = 0 at x* = (0, 0) or (-2, 0) within domain [-5,5].
 * '''Trefethen''': minimum at f(x*) = -3.30686865 at x* = (-0.024403, 0.210612) within domain [-10,10].
-* '''Trigonometric 1''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Trigonometric 2''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Venter Sobiezcczanski-Sobieski''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Watson''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Wayburn Seader 1''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Wayburn Seader 2''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Wayburn Seader 3''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Wavy''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Xin-She Yang 1''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Xin-She Yang 2''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Xin-She Yang 3''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Xin-She Yang 4''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Zakharov''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Zettl''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Zirilli''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Trigonometric 1''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [0,PI].
+* '''Trigonometric 2''': minimum at f(x*) = 1 at x* = (0.9, ..., 0.9) within domain [-500,500].
+* '''Venter Sobiezcczanski-Sobieski''': minimum at f(x*) = -400 at x* = (0, 0) within domain [-50,50].
+* '''Watson''': minimum at f(x*) = 0.002288 at x* = (-0.0158, 1.012, -0.2329, 1.260, -1.513, 0.9928) with a_i = i/29 within domain |x_i| <= 10.
+* '''Wayburn Seader 1''': minimum at f(x*) = 0 at x* = (1, 2) or (1.597, 0.806) within domain [-500,500].
+* '''Wayburn Seader 2''': minimum at f(x*) = 0 at x* = (0.2, 1) or (0.425, 1) within domain [-500,500].
+* '''Wayburn Seader 3''': minimum at f(x*) = 21.35 at x* = (5.611, 6.187) within domain [-500,500].
+* '''Wavy''': minimum at f(x*) = 0 at x* = (0, 0) with k = 10 within domain [-PI,PI].
+* '''Xin-She Yang 1''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-5,5].
+* '''Xin-She Yang 2''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-2PI,2PI].
+* '''Xin-She Yang 3''': minimum at f(x*) = -1 at x* = (0, ..., 0) with m = 5 and beta = 15 within domain [-20,20].
+* '''Xin-She Yang 4''': minimum at f(x*) = -1 at x* = (0, ..., 0) within domain [-10,10].
+* '''Zakharov''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-5,10].
+* '''Zettl''': minimum at f(x*) = -0.003791 at x* = (-0.0299, 0) within domain [-5,10].
+* '''Zirilli''': minimum at f(x*) = -0.3523 at x* = (-1.0465, 0) within domain [-10,10].
 
 Notice that the functions are implemented in '''src/function.c''' and examples can be found in '''examples/'''.
 
