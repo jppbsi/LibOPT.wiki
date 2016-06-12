@@ -65,38 +65,38 @@ LibOPT implements the following benchmarking functions:
 * '''Paviani''': minimum at f(x*) = -45.778 at x* = (9.350266, ..., 9.350266) within domain [2.0001,10].
 * '''Periodic''': minimum at f(x*) = 0.9 at x* = (0, 0) within domain [-10,10].
 * '''Powell Sum''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-1,1].
-* '''1st Price''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''2nd Price''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''3rd Price''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''4th Price''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Qing''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Quadratic''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Quartic''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Quintic''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Rastrigin''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Rosenbrock''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Rotated Ellipsoid 1''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Rotated Ellipsoid 2''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Rump''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Salomon''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''1st Schaffer''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''2nd Schaffer''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''3rd Schaffer''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''4th Schaffer''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Schmidt Vetters''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Schumer Steiglitz''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Schewefel''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Sphere''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Streched V Sine Wave''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Sum of Different Powers''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Sum Squares''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Styblinski-Tang''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''1st Holder Table''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''2nd Holder Table''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Carrom Table''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Testtube Holder''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Trecanni''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Trefethen''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''1st Price''': minimum at f(x*) = 0 at x* = (-5, -5), (-5, 5), (5, -5) or (5, 5) within domain [-500,500].
+* '''2nd Price''': minimum at f(x*) = 0.9 at x* = (0, 0) within domain [-10,10].
+* '''3rd Price''': minimum at f(x*) = 0 at x* = (-5, -5), (-5, 5), (5, -5) or (5, 5) within domain [-500,500].
+* '''4th Price''': minimum at f(x*) = 0 at x* = (0, 0), (2, 4) or (1.464, -2.506) within domain [-500,500].
+* '''Qing''': minimum at f(x*) = 0 at x* = (+-sqrt(i), ..., +-sqrt(i)) within domain [-500,500].
+* '''Quadratic''': minimum at f(x*) = -3873.7243 at x* = (0.19388, 0.48513) within domain [-10,10].
+* '''Quartic''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-1.28,1.28].
+* '''Quintic''': minimum at f(x*) = 0 at x* = (-1 or 2, ..., -1 or 2) within domain [-10,10].
+* '''Rastrigin''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-5.12,5.12].
+* '''Rosenbrock''': minimum at f(x*) = 0 at x* = (1, ..., 1) within domain [-30,30].
+* '''Rotated Ellipsoid 1''': minimum at f(x*) = 0 at x* = (0, 0) within domain [-500,500].
+* '''Rotated Ellipsoid 2''': minimum at f(x*) = 0 at x* = (0, 0) within domain [=500,500].
+* '''Rump''': minimum at f(x*) = 0 at x* = (0, 0) within domain [-500,500].
+* '''Salomon''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-100,100].
+* '''1st Schaffer''': minimum at f(x*) = 0 at x* = (0, 0) within domain [-100,100].
+* '''2nd Schaffer''': minimum at f(x*) = 0 at x* = (0, 0) within domain [-100,100].
+* '''3rd Schaffer''': minimum at f(x*) = 0.001230 at x* = (0, +-1.253002) or (+-1.253002, 0) within domain [-100,100].
+* '''4th Schaffer''': minimum at f(x*) = 0.292438 at x* = (0, +-1.253028) or (+-1.253028, 0) within domain [-100,100].
+* '''Schmidt Vetters''': minimum at f(x*) = 3 at x* = (0.78547, 0.78547, 0.78547) within domain [0,10].
+* '''Schumer Steiglitz''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-100,100].
+* '''Schewefel''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-100,100].
+* '''Sphere''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [0,10].
+* '''Streched V Sine Wave''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [0,10].
+* '''Sum of Different Powers''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-1,1].
+* '''Sum Squares''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-10,10].
+* '''Styblinski-Tang''': minimum at f(x*) = -78.332 at x* = (-2.903534, ..., -2.903534) within domain [-5,5].
+* '''1st Holder Table''': minimum at f(x*) = -26.920336 at x* = (+-9.646168, +-9.646168) within domain [-10,10].
+* '''2nd Holder Table''': minimum at f(x*) = -19.20850 at x* = (+-8.055023472141116, +-9.664590028909654) within domain [-10,10].
+* '''Carrom Table''': minimum at f(x*) = -24.1568155 at x* = (+-9.646157266348881, +-9.646134286497169) within domain [-10,10].
+* '''Testtube Holder''': minimum at f(x*) = -10.872300 at x* = (+-PI/2, 0) within domain [-10,10].
+* '''Trecanni''': minimum at f(x*) = 0 at x* = (0, 0) or (-2, 0) within domain [-5,5].
+* '''Trefethen''': minimum at f(x*) = -3.30686865 at x* = (-0.024403, 0.210612) within domain [-10,10].
 * '''Trigonometric 1''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Trigonometric 2''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Venter Sobiezcczanski-Sobieski''': minimum at f(x*) = 0 at x* = () within domain [,].
