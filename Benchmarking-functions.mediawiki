@@ -43,28 +43,28 @@ LibOPT implements the following benchmarking functions:
 * '''Egg Holder''': minimum at f(x*) = 959.64 at x* = (512, 404.2319) within domain [-512,512].
 * '''Exponential''': minimum at f(x*) = 1 at x* = (0, ..., 0) within domain [-1,1].
 * '''2-D Exponential''': minimum at f(x*) = 0 at x* = (0, 10) within domain [0,20].
-* '''Freudenstein Roth''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Giunta''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Goldstein-Price''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Griewank''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Gulf Research Problem''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Helical Valley''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Himmelblau''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Hosaki''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Jennrick-Sampson''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Keane''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Leon''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Levy''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''13th Levy''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Matyas''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''McCormick''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Miele Cantrell''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Parsopoulos''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Pen Holder''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Pathological''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Paviani''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Periodic''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Powell Sum''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Freudenstein Roth''': minimum at f(x*) = 0 at x* = (5, 4) within domain [-10,10].
+* '''Giunta''': minimum at f(x*) = 0.060447 at x* = (0.45834282, 0.45834282) within domain [-1,1].
+* '''Goldstein-Price''': minimum at f(x*) = 3 at x* = (0, -1) within domain [-2,2].
+* '''Griewank''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-100,100].
+* '''Gulf Research Problem''': minimum at f(x*) = 0 at x* = (50, 25, 1.5) within domain [0.1,100] for x_0, [0,25.6] for x_1 and [0,5] for x_2.
+* '''Helical Valley''': minimum at f(x*) = 0 at x* = (1, 0, 0) within domain [-10,10].
+* '''Himmelblau''': minimum at f(x*) = 0 at x* = (3, 2) within domain [-5,5].
+* '''Hosaki''': minimum at f(x*) = -2.3458 at x* = (4, 2) within domain [0,5] for x_0 and [0,6] for x_1.
+* '''Jennrick-Sampson''': minimum at f(x*) = 124.3612 at x* = (0.257825, 0.257825) within domain [-1,1].
+* '''Keane''': minimum at f(x*) = -0.673668 at x* = (0, 1.39325) or (1.39325, 0) within domain [0,10].
+* '''Leon''': minimum at f(x*) = 0 at x* = (1, 1) within domain [-1.2,1.2].
+* '''Levy''': minimum at f(x*) = 0 at x* = (1, ..., 1) within domain [-10,10].
+* '''13th Levy''': minimum at f(x*) = 0 at x* = (1, 1) within domain [-10,10].
+* '''Matyas''': minimum at f(x*) = 0 at x* = (0, 0) within domain [-10,10].
+* '''McCormick''': minimum at f(x*) = -1.9133 at x* = (-0.547, -1.547) within domain [-1.5,4] for x_0 and [-3,3] for x_1.
+* '''Miele Cantrell''': minimum at f(x*) = 0 at x* = (0, 1, 1, 1) within domain [-1,1].
+* '''Parsopoulos''': minimum at f(x*) = 0 at x* = (k*PI/2, lambda*PI) with k = +-1, +-3, ... and lambda = 0, +-1, +-2, ... within domain [-5,5].
+* '''Pen Holder''': minimum at f(x*) = -0.96354 at x* = (+-9.646168, +-9.646168) within domain [-11,11].
+* '''Pathological''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-100,100].
+* '''Paviani''': minimum at f(x*) = -45.778 at x* = (9.350266, ..., 9.350266) within domain [2.0001,10].
+* '''Periodic''': minimum at f(x*) = 0.9 at x* = (0, 0) within domain [-10,10].
+* '''Powell Sum''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-1,1].
 * '''1st Price''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''2nd Price''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''3rd Price''': minimum at f(x*) = 0 at x* = () within domain [,].
