@@ -34,15 +34,15 @@ LibOPT implements the following benchmarking functions:
 * '''Cross-in-Tray''': minimum at f(x*) = -2.06261 at x* = (1.3494, -1.3494), (1.3494, 1.3494), (-1.3494, 1.3494) or (-1.3494, -1.3494) within domain [-10,10].
 * '''Csendes''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-1,1].
 * '''Cube''': minimum at f(x*) = 0 at x* = (-1, 1) within domain [-10,10].
-* '''Damavandi''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Deckkers-Aarts''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Dixon-Price''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Easom''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''El-Attar-Vidyasagar-Dutta''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Egg Crate''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Egg Holder''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''Exponential''': minimum at f(x*) = 0 at x* = () within domain [,].
-* '''2-D Exponential''': minimum at f(x*) = 0 at x* = () within domain [,].
+* '''Damavandi''': minimum at f(x*) = 0 at x* = (2, 2) within domain [0,14].
+* '''Deckkers-Aarts''': minimum at f(x*) = -24777 at x* = (0, 15) or (0, -15) within domain [-20,20].
+* '''Dixon-Price''': minimum at f(x*) = 0 at x_i = 2^{-/frac{2^i-2}{2^i}} within domain [-10,10].
+* '''Easom''': minimum at f(x*) = 1 at x* = (PI, PI) within domain [-100,100].
+* '''El-Attar-Vidyasagar-Dutta''': minimum at f(x*) = 0.470427 at x* = (2.842503, 1.920175) within domain [-500,500].
+* '''Egg Crate''': minimum at f(x*) = 0 at x* = (0, 0) within domain [-5,5].
+* '''Egg Holder''': minimum at f(x*) = 959.64 at x* = (512, 404.2319) within domain [-512,512].
+* '''Exponential''': minimum at f(x*) = 1 at x* = (0, ..., 0) within domain [-1,1].
+* '''2-D Exponential''': minimum at f(x*) = 0 at x* = (0, 10) within domain [0,20].
 * '''Freudenstein Roth''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Giunta''': minimum at f(x*) = 0 at x* = () within domain [,].
 * '''Goldstein-Price''': minimum at f(x*) = 0 at x* = () within domain [,].
