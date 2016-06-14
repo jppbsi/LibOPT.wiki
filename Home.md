@@ -15,4 +15,4 @@ Contributors:
 <br>[2] A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimization algorithm with adaptive inertia weight, Applied Soft Computing, 11(4), pp. 3658 - 3670, 2011.
 <br>[3] X.-S. Yang and A. H. Gandomi. Bat algorithm: a novel approach for global engineering optimization, Engineering Computations, 5(29), pp. 464 - 483, 2012.
 <br>[4] X.-S. Yang. Flower pollination algorithm for global optimization. In: Proceedings of the 11th International Conference on Unconventional Computation and Natural Computation, pp. 240–249, 2012.
-<br>[5] J. Koza. Genetic programming: on the programming of computers by means of natural selection. The MIT Press, 1992
+<br>[5] J. Koza. Genetic programming: on the programming of computers by means of natural selection. The MIT Press, 1992.
