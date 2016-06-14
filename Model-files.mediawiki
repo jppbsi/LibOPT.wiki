@@ -41,4 +41,13 @@ Now, we need to set up the minimum and maximum frequency ranges, say that ''f_mi
 -5.12 5.12 #<LB> <UB> x[1]
 </source>
 Now, we need to set up the ''beta'' value, which is used to compute the Levy distribution, as well as the switch probability ''p'', which is basically the probability of local pollination.
+<br><br>
+<li>'''Uniform Firefly Algorithm (UPA)'''. Suppose we have a similar model file:</li>
+<source lang="c" line>
+10 2 10 #<n_particles> <dimension> <max_iterations>
+0.2 1 1 # <alpha> <beta_0> <gamma>
+-5.12 5.12 #<LB> <UB> x[0]
+-5.12 5.12 #<LB> <UB> x[1]
+</source>
+Now, we need to set up the ''alpha'' value, which is used to compute the randomized parameter, as well as the attractiveness ''beta_0'' and the light absorption coefficient ''gamma''.
 </ol>
