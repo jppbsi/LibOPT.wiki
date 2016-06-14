@@ -1,4 +1,4 @@
 1. CheckModelFile (Status = to be done)
-2. To write about FPA model file
+2. GP (Status = working on/Papa)
 
 **BA implementation:** Notice we are not considering adaptive soundness and pulse rate. We need to ask Yang about that.
