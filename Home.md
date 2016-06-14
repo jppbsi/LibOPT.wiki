@@ -4,7 +4,8 @@ LibOPT is an optimization library developed in C language for the development of
 * Particle Swarm Optimization with Adaptive Inertia Weight [2]
 * Bat Algorithm [3]
 * Flower Pollination Algorithm [4]
-* Genetic Programming [5]
+* Firefly Algorithm with Uniform Distribution (UFA) [5]
+* Genetic Programming [6]
 
 If you have any question, please let us know. Just a quick reminder: LibOPT aims at <u>minimizing</u> functions. So, keep that in mind when designing your functions.
 
@@ -15,4 +16,5 @@ Contributors:
 <br>[2] A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimization algorithm with adaptive inertia weight, Applied Soft Computing, 11(4), pp. 3658 - 3670, 2011.
 <br>[3] X.-S. Yang and A. H. Gandomi. Bat algorithm: a novel approach for global engineering optimization, Engineering Computations, 5(29), pp. 464 - 483, 2012.
 <br>[4] X.-S. Yang. Flower pollination algorithm for global optimization. In: Proceedings of the 11th International Conference on Unconventional Computation and Natural Computation, pp. 240–249, 2012.
-<br>[5] J. Koza. Genetic programming: on the programming of computers by means of natural selection. The MIT Press, 1992.
+<br>[5] X.-S. Yang. "Firefly algorithms for multimodal optimization." Stochastic algorithms: foundations and applications. Springer Berlin Heidelberg, pp. 169-178, 2009.
+<br>[6] J. Koza. Genetic programming: on the programming of computers by means of natural selection. The MIT Press, 1992.
