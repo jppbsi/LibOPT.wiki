@@ -17,6 +17,6 @@ Contributors:
 <br>[2] A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimization algorithm with adaptive inertia weight, Applied Soft Computing, 11(4), pp. 3658 - 3670, 2011.
 <br>[3] X.-S. Yang and A. H. Gandomi. Bat algorithm: a novel approach for global engineering optimization, Engineering Computations, 5(29), pp. 464 - 483, 2012.
 <br>[4] X.-S. Yang. Flower pollination algorithm for global optimization. In: Proceedings of the 11th International Conference on Unconventional Computation and Natural Computation, pp. 240–249, 2012.
-<br>[5] X.-S. Yang. Firefly algorithms for multimodal optimization. Stochastic algorithms: foundations and applications. Springer Berlin Heidelberg, pp. 169-178, 2009.
+<br>[5] X-S. Yang and X. He. Firefly Algorithm: Recent Advances and Applications, Int. J. Swarm Intelligence, Vol. 1, No. 1, pp. 36–50, 2013.
 <br>[6] X.-S. Yang and S. Deb. Cuckoo search via lévy flight. In: World Congress on Nature & Biologically Inspired Computing, pp. 210-214, 2009.
 <br>[7] J. Koza. Genetic programming: on the programming of computers by means of natural selection. The MIT Press, 1992.
