@@ -7,6 +7,7 @@ LibOPT is an optimization library developed in C language for the development of
 * Firefly Algorithm [5]
 * Cuckoo Search [6]
 * Genetic Programming [7]
+* Genetic Programming [8]
 
 If you have any question, please let us know. Just a quick reminder: LibOPT aims at <u>minimizing</u> functions. So, keep that in mind when designing your functions.
 
@@ -20,3 +21,4 @@ Contributors:
 <br>[5] X-S. Yang and X. He. Firefly Algorithm: Recent Advances and Applications, Int. J. Swarm Intelligence, Vol. 1, No. 1, pp. 36–50, 2013.
 <br>[6] X.-S. Yang and S. Deb. Cuckoo search via lévy flight. In: World Congress on Nature & Biologically Inspired Computing, pp. 210-214, 2009.
 <br>[7] J. Koza. Genetic programming: on the programming of computers by means of natural selection. The MIT Press, 1992.
+<br>[8] A. Hatamlou. Black hole: A new heuristic optimization approach for data clustering, Information Sciences, Vol. 222, pp. 175-184, 2013.
