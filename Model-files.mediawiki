@@ -66,4 +66,5 @@ Now, we need to set up the ''beta'' value, which is used to compute the Levy dis
 -5.12 5.12 #<LB> <UB> x[0]
 -5.12 5.12 #<LB> <UB> x[1]
 </source>
+We don't need to set up any additional parameters for BHA.
 </ol>
