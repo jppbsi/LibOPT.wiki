@@ -71,10 +71,10 @@ PARAM CONST #terminal nodes
 -5.0 5.0 #<LB> <UB> x[0]
 -7.0 7.0 #<LB> <UB> x[1]
 </source>
-Unlikely the previous model files, the first line now stands for the number of trees instead of the number of particles employed. The second line is in charge of setting the probability of reproduction, mutation and crossover of the GP trees. Also, it is needed to set the minimum and maximum depth of the trees.
-<br><br> Regarding the function nodes, there is a need to set which functions are going to be used to build up the trees. For instance, we have the following possible functions:
-<br><br> For the terminals, it is possible to use a parameter terminal or a constant number terminal.
-<br><br> Considering the next line, if you have a real-value optimization problem you must set it to 1. Hence, for a interger-value problem you just need to set this to 0. If your decision variables fall into a different range, set it to 1. Conversely, if they are in the same range, set it to 0.
+Unlikely the previous model files, the first line now stands for the number of trees instead of the number of particles employed. The second line is in charge of setting the probability of <i>reproduction</i>, <i>mutation</i> and <i>crossover</i> of the GP trees. Also, it is needed to set the <i>minimum</i> and <i>maximum depth</i> of the trees.
+<br><br> Regarding the function nodes, there is a need to set which functions are going to be used to build up the trees. For instance, we have the following possible functions: <i>SUM, SUB, MUL, DIV, ABS, SQRT, LOG, EXP, AND, OR, XOR, NOT.
+<br><br> For the terminals, it is possible to use a <i>parameter</i> terminal or a <i>constant</i> number terminal.
+<br><br> Considering the next line, if you have a real-value optimization problem you must set it to <i>1</i>. Hence, for a interger-value problem you just need to set this to <i>0</i>. If your decision variables fall into a different range, set it to <i>1</i>. Conversely, if they are in the same range, set it to <i>0</i>.
 <br><br> Finally, just set the lower and upper bound of your decision variables and you are ready to go!
 <br><br>
 <li>'''Black Hole Algorithm (BHA)'''. Suppose we have a similar model file:</li>
