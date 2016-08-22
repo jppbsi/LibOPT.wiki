@@ -113,6 +113,6 @@ LibOPT implements the following benchmarking functions:
 * '''Zettl''': minimum at f(x*) = -0.003791 at x* = (-0.0299, 0) within domain [-5,10].
 * '''Zirilli''': minimum at f(x*) = -0.3523 at x* = (-1.0465, 0) within domain [-10,10].
 
-Notice the functions are implemented in '''src/function.c''' and examples can be found in '''examples/'''. We have used the following paper as a reference for implementing the functions. Be aware that we have fixed all the little mistakes that could been found:
+Notice the functions are implemented in '''src/function.c''' and examples can be found in '''examples/'''. We have used the following paper as a reference for implementing the functions. Be aware that we have fixed all the little mistakes that could been found:<br><br>
 
 [1] Momin Jamil and Xin-She Yang, A literature survey of benchmark functions for global optimization problems, ''Int.  Journal of Mathematical Modelling and Numerical Optimisation'', Vol. 4, No. 2, pp. 150–194 (2013).
