@@ -84,4 +84,13 @@ Unlikely the previous model files, the first line now stands for the number of t
 -5.12 5.12 #<LB> <UB> x[1]
 </source>
 We don't need to set up any additional parameters for BHA.
+<br><br>
+<li>'''Migrating Birds Optimization (MBO)'''. Suppose we have a similar model file:</li>
+<source lang="c" line>
+10 2 10 #<n_particles> <dimension> <max_iterations>
+10 8 10 #<k> <X> <M>
+-4.5 4.5 #<LB> <UB> x[0]
+-4.5 4.5 #<LB> <UB> x[1]
+</source>
+Add text here.
 </ol>
