@@ -73,7 +73,7 @@ PARAM CONST #terminal nodes
 </source>
 Unlikely the previous model files, the first element of the first line stands now for the number of trees instead of the number of particles employed. The second line is in charge of setting the probability of <i>reproduction</i>, <i>mutation</i> and <i>crossover</i> of the GP trees. Also, it is needed to set the <i>minimum</i> and <i>maximum depth</i> of the trees.
 <br><br> Regarding the function nodes, there is a need to set what functions are going to be used to build up the trees. For now, we have the following possible functions: <i>SUM, SUB, MUL, DIV, ABS, SQRT, LOG, EXP, AND, OR, XOR, NOT</i>. However, it is possible to add more functions.
-<br><br> For the terminals, it is possible to use a <i>parameter</i> terminal or a <i>constant</i> number terminal.
+<br><br> For the terminals, it is possible to use a <i>parameter</i> terminal (PARAM) or a <i>constant</i> (CONST) terminal.
 <br><br> Considering the next line, if you have a real-valued optimization problem, you must set it to <i>1</i>. Hence, for an integer-valued problem, you just need to set this value to <i>0</i>. If your decision variables fall into a different range, you must set the next parameter to <i>1</i>. Conversely, if they are in the same range, you just set it to <i>0</i>, and the library considers the very same range for all decision variables. This tool is useful when you have hundreds of decision variables, and we know you do not want to set all these ranges, for sure!
 <br><br> Finally, just set the lower and upper bound of your decision variables, and you are ready to go!
 <br><br>
