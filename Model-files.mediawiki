@@ -92,5 +92,5 @@ We don't need to set up any additional parameters for BHA.
 -4.5 4.5 #<LB> <UB> x[0]
 -4.5 4.5 #<LB> <UB> x[1]
 </source>
-Add text here.
+Now, we need to set up the number of neighbours solutions to be considered and the number of neighbours shared with the next solution, the ''k'' and ''X'', respectively, as well as the number of tours ''M''. 
 </ol>
