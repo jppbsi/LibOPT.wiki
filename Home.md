@@ -23,4 +23,4 @@ Contributors:
 <br>[6] X.-S. Yang and S. Deb. Cuckoo search via lévy flight. In: World Congress on Nature & Biologically Inspired Computing, pp. 210-214, 2009.
 <br>[7] J. Koza. Genetic programming: on the programming of computers by means of natural selection. The MIT Press, 1992.
 <br>[8] A. Hatamlou. Black hole: A new heuristic optimization approach for data clustering, Information Sciences, Vol. 222, pp. 175-184, 2013.
-<br>[9]
+<br>[9] E. Duman, M. Uysal, and A. F. Alkaya. Migrating birds optimization: A new metaheuristic approach and its performance on quadratic assign- ment problem. Information Sciences, 217:65–77, 2012.
