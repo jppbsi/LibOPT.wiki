@@ -1,4 +1,4 @@
-LibOPT implements the following benchmarking functions:
+LibOPT-plus implements the following benchmarking functions:
 
 * '''1st Ackley''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-35,35].
 * '''2nd Ackley''': minimum at f(x*) = -200 at x* = (0, 0) within domain [-32,32].
