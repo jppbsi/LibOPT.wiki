@@ -9,6 +9,7 @@ LibOPT is an optimization library developed in C language for the development of
 * Genetic Programming [7]
 * Black Hole Algorithm [8]
 * Migrating Birds Optimization [9]
+* Geometric Semantic Genetic Programming [10]
 
 If you have any question, please let us know. Just a quick reminder: LibOPT aims at <u>minimizing</u> functions. So, keep that in mind when designing your functions.
 
@@ -24,3 +25,4 @@ Contributors:
 <br>[7] J. Koza. Genetic programming: on the programming of computers by means of natural selection. The MIT Press, 1992.
 <br>[8] A. Hatamlou. Black hole: A new heuristic optimization approach for data clustering, Information Sciences, Vol. 222, pp. 175-184, 2013.
 <br>[9] E. Duman, M. Uysal, and A. F. Alkaya. Migrating birds optimization: A new metaheuristic approach and its performance on quadratic assignment problem. Information Sciences, 217:65–77, 2012.
+<br>[10] A. Moraglio, K. Krawiec and C. G. Johnson. Geometric Semantic Genetic Programming, PPSN 2012, LNCS 7491, pp. 21--31, 2012.
