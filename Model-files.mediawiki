@@ -67,7 +67,7 @@ Now, we need to set up the ''beta'' value, which is used to compute the Levy dis
 2 5 #<minimum_depth_tree> <maximum_depth_tree>
 SUM MUL DIV SUB #function nodes
 PARAM CONST #terminal nodes
-1 1 #<integer-optimization problem> <the variables have different ranges>
+1 1 #<integer(binary)-optimization problem> <the variables have different ranges>
 -5.0 5.0 #<LB> <UB> x[0]
 -7.0 7.0 #<LB> <UB> x[1]
 </source>
@@ -92,5 +92,19 @@ We don't need to set up any additional parameters for BHA.
 -4.5 4.5 #<LB> <UB> x[0]
 -4.5 4.5 #<LB> <UB> x[1]
 </source>
-Now, we need to set up the number of neighbours solutions to be considered and the number of neighbours shared with the next solution, the ''k'' and ''X'', respectively, as well as the number of tours ''M''. 
+Now, we need to set up the number of neighbours solutions to be considered and the number of neighbours shared with the next solution, the ''k'' and ''X'', respectively, as well as the number of tours ''M''.
+<br><br>
+<li>'''Geometric Semantic Genetic Programming (GSGP)'''. Suppose we have a similar model file:</li>
+<source lang="c" line>
+10 2 7 #<n_trees> <dimension> <max_iterations>
+0.3 0.3 0.4 #<probability_of_reproduction> <probability_of_mutation> <probability_of_crossover>
+2 5 #<minimum_depth_tree> <maximum_depth_tree>
+AND OR XOR NOT #function nodes
+PARAM CONST #terminal nodes
+1 1 #<integer(binary)-optimization problem> <the variables have different ranges>
+-5.0 5.0 #<LB> <UB> x[0]
+-7.0 7.0 #<LB> <UB> x[1]
+</source>
+The same approach used on GP's model file can be seen for GSGP. Note that we still only have implemented the binary version for GSGP (BGSGP). Considering this fact, the functions nodes needs to be binary (logical) functions, i.e., AND, OR, XOR, NOT.
+<br><br>
 </ol>
