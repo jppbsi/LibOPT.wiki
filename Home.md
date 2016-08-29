@@ -11,7 +11,7 @@ LibOPT-plus is an optimization library developed in C language for the developme
 * Migrating Birds Optimization [9]
 * Geometric Semantic Genetic Programming [10]
 
-If you have any question, please let us know. Just a quick reminder: LibOPT aims at <u>minimizing</u> functions. So, keep that in mind when designing your functions.
+If you have any question, please let us know. Just a quick reminder: LibOPT-plus aims at <u>minimizing</u> functions. So, keep that in mind when designing your functions.
 
 Contributors:
 
