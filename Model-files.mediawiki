@@ -114,6 +114,6 @@ The same approach used on GP's model file can be seen for GSGP. Note that we sti
 -5.12 5.12 #<LB> <UB> x[0]
 -5.12 5.12 #<LB> <UB> x[1]
 </source>
-Note that the number of particles is already equivalent to the number of food sources. Therefore, the number of bees pertaining the colony will always the the double of this number, i.e., 20. Next, we need to define the number of trial limits for each source, any number above from zero can be taken into account.
+Note that the number of particles is already equivalent to the number of food sources. Therefore, the number of bees pertaining the colony will always the the double of this number, i.e., 20. Next, we need to define the number of trial limits for each food source, any number above from zero can be taken into account.
 <br><br>
 </ol>
