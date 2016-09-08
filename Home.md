@@ -27,4 +27,4 @@ Contributors:
 <br>[8] A. Hatamlou. Black hole: A new heuristic optimization approach for data clustering, Information Sciences, Vol. 222, pp. 175-184, 2013.
 <br>[9] E. Duman, M. Uysal, and A. F. Alkaya. Migrating birds optimization: A new metaheuristic approach and its performance on quadratic assignment problem. Information Sciences, 217:65–77, 2012.
 <br>[10] A. Moraglio, K. Krawiec and C. G. Johnson. Geometric Semantic Genetic Programming, PPSN 2012, LNCS 7491, pp. 21--31, 2012.
-<br>[11] D. Karaboga and B. Basturk. "A powerful and efficient algorithm for numerical function optimization: artificial bee colony (ABC) algorithm." Journal of global optimization 39.3 (2007): 459-471.
+<br>[11] D. Karaboga and B. Basturk. A powerful and efficient algorithm for numerical function optimization: artificial bee colony (ABC) algorithm. Journal of Global Optimization 39.3 (2007): 459-471.
