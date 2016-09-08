@@ -107,4 +107,13 @@ PARAM CONST #terminal nodes
 </source>
 The same approach used on GP's model file can be seen for GSGP. Note that we still only have implemented the binary version for GSGP (BGSGP). Considering this fact, the functions nodes needs to be binary (logical) functions, i.e., AND, OR, XOR, NOT.
 <br><br>
+<li>'''Artificial Bee Colony (ABC)'''. Suppose we have a similar model file:</li>
+<source lang="c" line>
+10 2 10 #<n_particles> <dimension> <max_iterations>
+10 #<number of trial limits>
+-5.12 5.12 #<LB> <UB> x[0]
+-5.12 5.12 #<LB> <UB> x[1]
+</source>
+Note that the number of particles is already equivalent to the number of food sources. Therefore, the number of bees pertaining the colony will always the the double of this number, i.e., 20. Next, we need to define the number of trial limits for each source, any number above from zero can be taken into account.
+<br><br>
 </ol>
