@@ -1,1 +1,1 @@
-o
+LibOPT-plus also implements a tensor-version based for some optimization techniques. This document aims at explaining how to use them. Let's get started!
