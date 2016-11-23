@@ -116,4 +116,13 @@ The same approach used on GP's model file can be seen for GSGP. Note that we sti
 </source>
 Note that the number of particles is already equivalent to the number of food sources. Therefore, the number of bees pertaining the colony will always the the double of this number, i.e., 20. Next, we need to define the number of trial limits for each food source, any number above from zero can be taken into account.
 <br><br>
+<li>'''Water Cycle Algorithm (WCA)'''. Suppose we have a similar model file:</li>
+<source lang="c" line>
+10 2 10 # <n_particles> <dimension> <max_iterations>
+1.5 0.8 # <nsr> <dmax>
+-30 30 # <LB> <UB> x[0]
+-30 30 # <LB> <UB> x[1]
+</source>
+We need to set the number of rivers + sea (nsr) and the maximum value of the evaporation condition, represented by dmax.
+<br><br>
 </ol>
