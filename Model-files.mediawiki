@@ -123,6 +123,6 @@ Note that the number of particles is already equivalent to the number of food so
 -30 30 # <LB> <UB> x[0]
 -30 30 # <LB> <UB> x[1]
 </source>
-Now, we need to set the number of rivers + sea (nsr) and the maximum value of the evaporation condition, represented by dmax.
+Now, we need to set up the number of rivers + sea (nsr) and the maximum value of the evaporation condition, represented by dmax.
 <br><br>
 </ol>
