@@ -105,7 +105,7 @@ PARAM CONST #terminal nodes
 -5.0 5.0 #<LB> <UB> x[0]
 -7.0 7.0 #<LB> <UB> x[1]
 </source>
-The same approach used on GP's model file can be seen for GSGP. Note that we still only have implemented the binary version for GSGP (BGSGP). Considering this fact, the functions nodes need to be binary (logical) functions only, i.e., AND, OR, XOR, NOT.
+The same approach used on GP's model file can be seen for GSGP. Considering this fact, the functions nodes need to be binary (logical) functions, i.e., AND, OR, XOR, NOT or real-valued, i.e., SUM, SUB, MUL, DIV, ABS, SQRT, LOG, EXP. Just remember to set "integer(binary)-optimization problem" to 1 when using binary operators and to 0 when using real-valued ones.
 <br><br>
 <li>'''Artificial Bee Colony (ABC)'''. Suppose we have a similar model file:</li>
 <source lang="c" line>
