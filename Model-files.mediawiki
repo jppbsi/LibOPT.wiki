@@ -125,13 +125,15 @@ Note that the number of particles is already equivalent to the number of food so
 </source>
 Now, we need to set up the number of rivers + sea (nsr) and the maximum value of the evaporation condition, represented by dmax.
 <br><br>
-<li>'''Harmony Search (HS)'''. Suppose we have a similar model file:</li>
+<li>'''Harmony Search (HS)''', '''Improved Harmony Search (IHS)'''. Suppose we have a similar model file:</li>
 <source lang="c" line>
 10 2 10 # <n_particles> <dimension> <max_iterations>
-0.7 0.7 10 # <HMCR> <PAR> <bw>
+0.7 # <HMCR>
+0.7 0 1 # <PAR> <PAR_min> <PAR_max>
+10 0 20 # <bw> <bw_min> <bw_max>
 -30 30 # <LB> <UB> x[0]
 -30 30 # <LB> <UB> x[1]
 </source>
-Now, we need to set up the harmony memory considering rate (HMCR), the pitch adjusting rate (PAR) and its bandwidth parameter (bw).
+Now, we need to set up the harmony memory considering rate (HMCR), the pitch adjusting rate (PAR) and its bandwidth parameter (bw). Note that you just to set up the minimum and maximum values for PAR and bw when using the IHS.
 <br><br>
 </ol>
