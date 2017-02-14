@@ -43,4 +43,4 @@ int main(){
 }
 </source>
 
-The currently optimization techniques which have a tensor-based version are: ABC, BA, BHA, CS, FA, FPA, HS and PSO.
+The currently optimization techniques which have a tensor-based version are: ABC, BA, BHA, CS, FA, FPA, HS, IHS, PSF-HS and PSO.
