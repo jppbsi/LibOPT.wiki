@@ -18,8 +18,6 @@ LibOPT-plus is an optimization library developed in C language for the developme
 
 If you have any question, please let us know. Just a quick reminder: LibOPT-plus aims at <u>minimizing</u> functions. So, keep that in mind when designing your functions.
 
-Contributors:
-
 **References**
 <br>[1] J. Kennedy, R. C. Eberhart and Y. Shi. Swarm Intelligence, Morgan Kaufmann Series in Artificial Intelligence, 2001.
 <br>[2] A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimization algorithm with adaptive inertia weight, Applied Soft Computing, 11(4), pp. 3658 - 3670, 2011.
