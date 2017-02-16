@@ -13,6 +13,8 @@ LibOPT-plus is an optimization library developed in C language for the developme
 * Artificial Bee Colony [11]
 * Water Cycle Algorithm [12]
 * Harmony Search [13]
+* Improved Harmony Search [14]
+* Parameter-setting-free Harmony Search [15]
 
 If you have any question, please let us know. Just a quick reminder: LibOPT-plus aims at <u>minimizing</u> functions. So, keep that in mind when designing your functions.
 
@@ -32,3 +34,5 @@ Contributors:
 <br>[11] D. Karaboga and B. Basturk. A powerful and efficient algorithm for numerical function optimization: artificial bee colony (ABC) algorithm. Journal of Global Optimization 39.3 (2007): 459-471.
 <br>[12] H. Eskandar, et al. Water cycle algorithm – A novel metaheuristic optimization method for solving constrained engineering optimization problems. Computers & Structures 110 (2012): 151-166.
 <br>[13] Z. W. Geem, J. H. Kim, and G. V. Loganathan. A new heuristic optimization algorithm: harmony search. Simulation 76.2 (2001): 60-68.
+<br>[14] M. Mahdavi, M. Fesanghary, and E. Damangir. An improved harmony search algorithm for solving optimization problems. Applied mathematics and computation 188.2 (2007): 1567-1579.
+<br>[15] Z. W. Geem and K.-B. Sim. Parameter-setting-free harmony search algorithm. Applied Mathematics and Computation 217.8 (2010): 3881-3889.
