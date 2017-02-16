@@ -125,7 +125,7 @@ Note that the number of particles is already equivalent to the number of food so
 </source>
 Now, we need to set up the number of rivers + sea (nsr) and the maximum value of the evaporation condition, represented by dmax.
 <br><br>
-<li>'''Harmony Search (HS)''', '''Improved Harmony Search (IHS)''', '''Parameter-setting-free Harmony Search (PSF-HS)'''. Suppose we have a similar model file:</li>
+<li>'''Harmony Search (HS)''', '''Improved Harmony Search (IHS)''' and '''Parameter-setting-free Harmony Search (PSF-HS)'''. Suppose we have a similar model file:</li>
 <source lang="c" line>
 10 2 10 # <n_particles> <dimension> <max_iterations>
 0.7 # <HMCR>
