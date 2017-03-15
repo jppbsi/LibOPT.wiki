@@ -3,7 +3,6 @@ LibOPT-plus is pretty easy to get started. In short, what you need to do is just
 For example, consider the benchmarking function ''Sphere'' running under ''PSO'' optimization, available in '''examples/PSO.c'''. The source-code related to this file is displayed below:
 
 <source lang="c" line>
- #include "opt.h"
  #include "common.h"
  #include "function.h"
  #include "pso.h"
@@ -14,7 +13,7 @@ int main(){
     int i;
         
     s = CreateSearchSpace(10, 2, _PSO_); /* It creates a search space with 10 agents for a 2-D problem. We are going to use PSO to solve it. */
-    
+
     /* It initializes PSO parameters */
     s->w = 1.4;
     s->c1 = 1.4;
@@ -28,7 +27,9 @@ int main(){
     }
     
     InitializeSearchSpace(s); /* It initalizes the search space */
-    runPSO(s, Sphere); /* It minimizes function Sphere */
+
+    if (CheckSearchSpace(s, _PSO_)) /* It checks wether the search space is valid or not */
+        runPSO(s, Sphere); /* It minimizes function Sphere */
     
     DestroySearchSpace(&s, _PSO_); /* It deallocates the search space */
     
@@ -59,7 +60,7 @@ for (i = 0; i < s->n; i++){
 <source lang="c" line>
 InitializeSearchSpace(s);
 </source>
-<li>To run the optimization technique.</li>
+<li>Note that you can use the function <code>CheckSearchSpace</code> to check whether the search space is valid or not. To run the optimization technique:</li>
 <source lang="c" line>
 runPSO(s, Sphere);
 </source>
