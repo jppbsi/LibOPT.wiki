@@ -26,7 +26,6 @@ int main(){
         s->LB[i] = -5.12;
         s->UB[i] = 5.12;
     }
-    /******/
     
     InitializeSearchSpace(s); /* It initalizes the search space */
     runPSO(s, Sphere); /* It minimizes function Sphere */
