@@ -1,6 +1,6 @@
 LibOPT-plus is pretty easy to get started. In short, what you need to do is just to pick an optimization technique, find a problem and have fun! Here, we show you a step-by-step tutorial to accomplish your mission.
 
-For example, consider the benchmarking function ''Sphere'', available in '''examples/sphere.c'''. The source-code related to this file is displayed below:
+For example, consider the benchmarking function ''Sphere'' running under ''PSO'' optimization, available in '''examples/PSO.c'''. The source-code related to this file is displayed below:
 
 <source lang="c" line>
  #include "opt.h"
