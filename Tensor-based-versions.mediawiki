@@ -1,4 +1,4 @@
-LibOPT-plus also implements a tensor-version based for some optimization techniques. This document aims at explaining how to use them. Let's get started!
+LibOPT also implements a tensor-version based for some optimization techniques. This document aims at explaining how to use them. Let's get started!
 
 For instance, this is the example of TensorPSO. It runs on the same model file for regular PSO. The only difference is that you need to select the identifer of the tensor space you want to use.
 
