@@ -1,4 +1,4 @@
-LibOPT is an optimization library developed in C language for the development of meta-heuristic-based techniques. Currently, we have the following techniques implemented and tested:
+LibOPT is an optimization library developed in C language for the development of metaheuristic-based techniques. Currently, we have the following techniques implemented and tested:
 
 * Particle Swarm Optimization [1]
 * Particle Swarm Optimization with Adaptive Inertia Weight [2]
