@@ -49,15 +49,16 @@ Agent *CreateAgent(int n, int opt_id){
     switch (opt_id){
         case _PSO_:
             a->v = (double *)malloc(n*sizeof(double));
-            break;
+        break;
         ...
         case _BSO_: /* >>> NEW CASE HERE <<< */
             a->strength = (double *)malloc(n*sizeof(double));
-            break;
+        break;
         default:
             free(a);
             fprintf(stderr,"\nInvalid optimization identifier @CreateAgent\n");
             return NULL;
+        break;
     }
     
     a->x = (double *)malloc(n*sizeof(double));
@@ -84,13 +85,13 @@ void DestroyAgent(Agent **a, int opt_id){
     switch (opt_id){
         case _PSO_:
             if(tmp->v) free(tmp->v);
-            break;
+        break;
         case _BSO_:
             if(tmp->strength) free(tmp->strength); /* >>> DEALLOCATE YOUR VARIABLE HERE <<<*/
-            break;   
+        break;   
         default:
             fprintf(stderr,"\nInvalid optimization identifier @DestroyAgent.\n");
-            break;     
+        break;     
     }
     
     free(tmp);
