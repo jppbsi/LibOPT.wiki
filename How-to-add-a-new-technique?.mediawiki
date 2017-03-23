@@ -132,7 +132,7 @@ SearchSpace *CreateSearchSpace(int m, int n, int opt_id){
     switch (opt_id){
         case _BSO_:
             /* >>> NEW VARIABLE HERE <<<*/
-            break;        
+        break;        
     }
     return s;
 }
@@ -160,10 +160,10 @@ void DestroySearchSpace(SearchSpace **s, int opt_id){
     switch (opt_id){
         case _BSO_:
             /* >>> DEALLOCATE YOUR VARIABLE HERE <<<*/
-            break;        
+        break;        
         default:
             fprintf(stderr,"\nInvalid optimization identifier @DestroySearchSpace.\n");
-            break;
+        break;
     }
     
     free(tmp);
