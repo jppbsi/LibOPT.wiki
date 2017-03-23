@@ -70,7 +70,8 @@ Agent *CreateAgent(int n, int opt_id){
 <source lang="c">
 /* It deallocates an agent
 Parameters:
-a: address of the agent to be deallocated */
+a: address of the agent to be deallocated
+opt_id: identifier of the optimization technique */
 void DestroyAgent(Agent **a, int opt_id){
     Agent *tmp = NULL;
 
@@ -140,7 +141,8 @@ SearchSpace *CreateSearchSpace(int m, int n, int opt_id){
 <source lang="c">
 /* It deallocates a search space
 Parameters:
-s: address of the search space to be deallocated */
+s: address of the search space to be deallocated
+opt_id: identifier of the optimization technique */
 void DestroySearchSpace(SearchSpace **s, int opt_id){
     SearchSpace *tmp = NULL;
     int i;
