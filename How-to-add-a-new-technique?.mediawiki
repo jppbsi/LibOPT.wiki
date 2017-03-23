@@ -172,8 +172,10 @@ void DestroySearchSpace(SearchSpace **s, int opt_id){
 <ol>
 <li>in file '''include/bso.h''':
 <source lang="c">
- #ifndef _OPT_H_
- #define _OPT_H_
+ #ifndef BSO_H
+ #define BSO_H
+
+ #include opt.h
  ... /* >>> YOUR NEW CODE HERE <<< */
  #endif
 </source>
