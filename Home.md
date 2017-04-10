@@ -25,7 +25,7 @@ LibOPT is an optimization library developed in C language for the development of
 If you have any question, please let us know. Just a quick reminder: LibOPT aims at <u>minimizing</u> functions. So, keep that in mind when designing your functions.
 
 **References**
-<br>[1] J. Kennedy, R. C. Eberhart and Y. Shi. Swarm intelligence, Morgan Kaufmann Series in Artificial Intelligence (2001).
+<br>[1] J. Kennedy, R. C. Eberhart and Y. Shi. Swarm intelligence. Artificial Intelligence (2001).
 <br>[2] A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimization algorithm with adaptive inertia weight. Applied Soft Computing 11.4 (2011): 3658-3670.
 <br>[3] X.-S. Yang and A. H. Gandomi. Bat algorithm: A novel approach for global engineering optimization. Engineering Computations 5.29 (2012): 464-483.
 <br>[4] X.-S. Yang. Flower pollination algorithm for global optimization. Proceedings of the 11th International Conference on Unconventional Computation and Natural Computation (2012): 240-249.
@@ -34,7 +34,7 @@ If you have any question, please let us know. Just a quick reminder: LibOPT aims
 <br>[7] J. Koza. Genetic programming: On the programming of computers by means of natural selection. MIT Press (1992).
 <br>[8] A. Hatamlou. Black hole: A new heuristic optimization approach for data clustering. Information Sciences 222 (2013): 175-184.
 <br>[9] E. Duman, M. Uysal, and A. F. Alkaya. Migrating birds optimization: A new metaheuristic approach and its performance on quadratic assignment problem. Information Sciences 217 (2012):65-77.
-<br>[10] A. Moraglio, K. Krawiec and C. G. Johnson. Geometric semantic genetic programming. Lecture Notes in Computer Science 7491 (2012): 21--31.
+<br>[10] A. Moraglio, K. Krawiec and C. G. Johnson. Geometric semantic genetic programming. Lecture Notes in Computer Science 7491 (2012): 21-31.
 <br>[11] D. Karaboga and B. Basturk. A powerful and efficient algorithm for numerical function optimization: Artificial bee colony (ABC) algorithm. Journal of Global Optimization 39.3 (2007): 459-471.
 <br>[12] H. Eskandar, et al. Water cycle algorithm – A novel metaheuristic optimization method for solving constrained engineering optimization problems. Computers & Structures 110 (2012): 151-166.
 <br>[13] Z. W. Geem, J. H. Kim, and G. V. Loganathan. A new heuristic optimization algorithm: Harmony search. Simulation 76.2 (2001): 60-68.
