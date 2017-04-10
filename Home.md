@@ -38,6 +38,6 @@ If you have any question, please let us know. Just a quick reminder: LibOPT aims
 <br>[11] D. Karaboga and B. Basturk. A powerful and efficient algorithm for numerical function optimization: Artificial bee colony (ABC) algorithm. Journal of Global Optimization 39.3 (2007): 459-471.
 <br>[12] H. Eskandar, et al. Water cycle algorithm – A novel metaheuristic optimization method for solving constrained engineering optimization problems. Computers & Structures 110 (2012): 151-166.
 <br>[13] Z. W. Geem, J. H. Kim, and G. V. Loganathan. A new heuristic optimization algorithm: Harmony search. Simulation 76.2 (2001): 60-68.
-<br>[14] M. Mahdavi, M. Fesanghary, and E. Damangir. An improved harmony search algorithm for solving optimization problems. Applied mathematics and computation 188.2 (2007): 1567-1579.
+<br>[14] M. Mahdavi, M. Fesanghary, and E. Damangir. An improved harmony search algorithm for solving optimization problems. Applied Mathematics and Computation 188.2 (2007): 1567-1579.
 <br>[15] Z. W. Geem and K.-B. Sim. Parameter-setting-free harmony search algorithm. Applied Mathematics and Computation 217.8 (2010): 3881-3889.
 <br>[16] J. P. Papa, D. R. Pereira, A. J. Baldassin and X.-S. Yang. On the harmony search using quaternions. In: Proceedings of the 7th International IAPR TC3 Workshop on Artificial Neural Networks in Pattern Recognition. Artificial Neural Networks in Pattern Recognition 9896 (2016): 126-137. 
