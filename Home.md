@@ -27,7 +27,7 @@ If you have any question, please let us know. Just a quick reminder: LibOPT aims
 **References**
 <br>[1] J. Kennedy, R. C. Eberhart and Y. Shi. Swarm intelligence, Morgan Kaufmann Series in Artificial Intelligence (2001).
 <br>[2] A. Nickabadi, M. M. Ebadzadeh and R. Safabakhsh. A novel particle swarm optimization algorithm with adaptive inertia weight. Applied Soft Computing 11.4 (2011): 3658-3670.
-<br>[3] X.-S. Yang and A. H. Gandomi. Bat algorithm: a novel approach for global engineering optimization. Engineering Computations 5.29 (2012): 464-483.
+<br>[3] X.-S. Yang and A. H. Gandomi. Bat algorithm: A novel approach for global engineering optimization. Engineering Computations 5.29 (2012): 464-483.
 <br>[4] X.-S. Yang. Flower pollination algorithm for global optimization. Proceedings of the 11th International Conference on Unconventional Computation and Natural Computation (2012): 240-249.
 <br>[5] X.-S. Yang and X. He. Firefly algorithm: Recent advances and applications, International Journal of Swarm Intelligence 1.1 (2013): 36–50.
 <br>[6] X.-S. Yang and S. Deb. Cuckoo search via lévy flight. World Congress on Nature & Biologically Inspired Computing (2009): 210-214.
@@ -40,4 +40,4 @@ If you have any question, please let us know. Just a quick reminder: LibOPT aims
 <br>[13] Z. W. Geem, J. H. Kim, and G. V. Loganathan. A new heuristic optimization algorithm: Harmony search. Simulation 76.2 (2001): 60-68.
 <br>[14] M. Mahdavi, M. Fesanghary, and E. Damangir. An improved harmony search algorithm for solving optimization problems. Applied mathematics and computation 188.2 (2007): 1567-1579.
 <br>[15] Z. W. Geem and K.-B. Sim. Parameter-setting-free harmony search algorithm. Applied Mathematics and Computation 217.8 (2010): 3881-3889.
-<br>[16] J. P. Papa, D. R. Pereira, A. J. Baldassin and X.-S. Yang. On the harmony search using quaternions. Artificial Neural Networks in Pattern Recognition 9896 (2016): 126-137. 
+<br>[16] J. P. Papa, D. R. Pereira, A. J. Baldassin and X.-S. Yang. On the harmony search using quaternions. In: Proceedings of the 7th International IAPR TC3 Workshop on Artificial Neural Networks in Pattern Recognition. Artificial Neural Networks in Pattern Recognition 9896 (2016): 126-137. 
