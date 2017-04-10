@@ -33,7 +33,7 @@ If you have any question, please let us know. Just a quick reminder: LibOPT aims
 <br>[6] X.-S. Yang and S. Deb. Cuckoo search via lévy flight. World Congress on Nature & Biologically Inspired Computing (2009): 210-214.
 <br>[7] J. Koza. Genetic programming: On the programming of computers by means of natural selection. MIT Press (1992).
 <br>[8] A. Hatamlou. Black hole: A new heuristic optimization approach for data clustering. Information Sciences 222 (2013): 175-184.
-<br>[9] E. Duman, M. Uysal, and A. F. Alkaya. Migrating birds optimization: A new metaheuristic approach and its performance on quadratic assignment problem. Information Sciences 217 (2012):65-77.
+<br>[9] E. Duman, M. Uysal, and A. F. Alkaya. Migrating birds optimization: A new metaheuristic approach and its performance on quadratic assignment problem. Information Sciences 217 (2012): 65-77.
 <br>[10] A. Moraglio, K. Krawiec and C. G. Johnson. Geometric semantic genetic programming. Lecture Notes in Computer Science 7491 (2012): 21-31.
 <br>[11] D. Karaboga and B. Basturk. A powerful and efficient algorithm for numerical function optimization: Artificial bee colony (ABC) algorithm. Journal of Global Optimization 39.3 (2007): 459-471.
 <br>[12] H. Eskandar, et al. Water cycle algorithm – A novel metaheuristic optimization method for solving constrained engineering optimization problems. Computers & Structures 110 (2012): 151-166.
