@@ -22,7 +22,9 @@ LibOPT is an optimization library developed in C language for the development of
 
   * Quaternion Harmony Search [16]
 
-If you have any question, please let us know. Just a quick reminder: LibOPT aims at <u>minimizing</u> functions. So, keep that in mind when designing your functions.
+If you have any question, please let us know. The white paper about LibOPT can be accessed [here](https://arxiv.org/abs/1704.05174). 
+
+Just a quick reminder: LibOPT aims at <u>minimizing</u> functions. So, keep that in mind when designing your functions.
 
 **References**
 <br>[1] J. Kennedy, R. C. Eberhart and Y. Shi. Swarm intelligence. Artificial Intelligence (2001).
