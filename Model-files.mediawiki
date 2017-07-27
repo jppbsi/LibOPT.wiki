@@ -136,4 +136,15 @@ Now, we need to set up the number of rivers + sea (nsr) and the maximum value of
 </source>
 Now, we need to set up the harmony memory considering rate (HMCR), the pitch adjusting rate (PAR) and its bandwidth parameter (bw). Note that you just to set up the minimum and maximum values for PAR and bw when using the IHS and that you do not need to setup bw for PSF-HS.
 <br><br>
+<li>'''Brain Storm Optimization (BSO)'''. Suppose we have the following model file:</li>
+<source lang="c" line>
+10 2 10 #<n_particles> <dimension> <max_iterations>
+3 # <k>
+0.3 0.4 0.3 # <p_one_cluster> <p_one_center> <p_two_centers>
+-5.12 5.12 # <LB> <UB> x[0]
+-5.12 5.12 # <LB> <UB> x[1]
+</source>
+As aforementioned, the first line contains three ''integers'': number of agents (particles), number of decision variables (dimension) and number of iterations. <u>Notice everything right after the caracter # is considering a comment, thus not taking into account by the parser.</u>
+<br><br> The next two lines configure BSO parameters: ''k'' (i.e., the number of clusters), ''p_one_cluster'' (i.e., the probability of selecting a cluster center), ''p_one_center'' (i.e., probability of randomly selecting an idea from a probabilistic selected cluster), and ''p_two_centers'' (i.e, probability of of creating a random combination of two probabilistic selected clusters).
+<br><br>The last two lines aim at setting up the range of each decision variable. Since we have two dimensions in the example, each line stands for one variable, say x[0] and later x[1].<br><br>
 </ol>
