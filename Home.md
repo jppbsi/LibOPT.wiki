@@ -17,7 +17,8 @@ LibOPT is an optimization library developed in C language for the development of
   * Harmony Search [13]
   * Improved Harmony Search [14]
   * Parameter-setting-free Harmony Search [15]
-  * Brain Storm Optimization [17] (under development)
+  * Brain Storm Optimization [17]
+  * Lion Optimization Algorithm [18]
 
 * Quaternion-based
 
@@ -45,3 +46,4 @@ Just a quick reminder: LibOPT aims at <u>minimizing</u> functions. So, keep that
 <br>[15] Z. W. Geem and K.-B. Sim. Parameter-setting-free harmony search algorithm. Applied Mathematics and Computation, vol. 217, n. 8, pp 3881-3889 (2010).
 <br>[16] J. P. Papa, D. R. Pereira, A. J. Baldassin and X.-S. Yang. On the harmony search using quaternions. Proceedings of the 7th International IAPR TC3 Workshop on Artificial Neural Networks in Pattern Recognition, pp. 126-137 (2016). 
 <br>[17] Y.H. Shi. An Optimization Algorithm Based on Brainstorming Process. International Journal of Swarm Intelligence Research (2011). 
+<br>[18] M. Yazdani and F. Jolai. Lion optimization algorithm (LOA): a nature-inspired metaheuristic algorithm. Journal of Computational Design and Engineering, vol. 3, n. 1, pp 24-36 (2016).
