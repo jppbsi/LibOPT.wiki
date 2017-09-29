@@ -146,5 +146,16 @@ Now, we need to set up the harmony memory considering rate (HMCR), the pitch adj
 </source>
 As aforementioned, the first line contains three ''integers'': number of agents (particles), number of decision variables (dimension) and number of iterations. <u>Notice everything right after the caracter # is considering a comment, thus not taking into account by the parser.</u>
 <br><br> The next two lines configure BSO parameters: ''k'' (i.e., the number of clusters), ''p_one_cluster'' (i.e., the probability of selecting a cluster center), ''p_one_center'' (i.e., the probability of randomly selecting an idea from a probabilistic selected cluster), and ''p_two_centers'' (i.e, the probability of of creating a random combination of two probabilistic selected clusters).
-<br><br>The last two lines aim at setting up the range of each decision variable. Since we have two dimensions in the example, each line stands for one variable, say x[0] and later x[1].<br><br>
+<br><br>The last two lines aim at setting up the range of each decision variable. Since we have two dimensions in the example, each line stands for one variable, say x[0] and later x[1].
+<br><br>
+<li>'''Lion Optimization Algorithm (LOA)'''. Suppose we have the following model file:</li>
+<source lang="c" line>
+10 2 10 # <n_particles> <dimension> <max_iterations>
+0.8 0.2 0.2 0.3 0.2 0.4 4 # <sex rate> <percent of nomad lions> <roaming percent> <mating probability> <mutate probability> <immigrate rate> <number of prides> 
+-5.12 5.12 # <LB> <UB> x[0]
+-5.12 5.12 # <LB> <UB> x[1]
+</source>
+One can notice that LOA demands the following parameters: sex rate (probability of males), percent of nomad lions, percent of roaming lions, mating probability, mutation probability, immigration rate and the number of prides.
+<br><br>The last two lines aim at setting up the range of each decision variable. Since we have two dimensions in the example, each line stands for one variable, say x[0] and later x[1].
+<br><br>
 </ol>
