@@ -1,1 +1,1 @@
-In this page, we present the protocol used to compare some techniques over a few fitness functions also available in library.
+In this page, we present the protocol used to compare some techniques over a few fitness functions also available in the library.
