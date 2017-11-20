@@ -2,6 +2,6 @@ In this page, we present the protocol used to compare some techniques over a few
 
 | Technique | 10D | 25D | 50D | 100D |
 |-----------|-----|-----|-----|------|
-| ABC       |     |     |     |      |
+| ABC       |  (0.0,0.0,0.0)   |  (0.0,0.0,0.0)   |   (0.0,0.0,0.0)  |  (0.0,0.0,0.0)    |
 | QABC      |     |     |     |      |
 | OABC      |     |     |     |      |
