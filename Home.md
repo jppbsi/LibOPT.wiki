@@ -48,4 +48,4 @@ Just a quick reminder: LibOPT aims at <u>minimizing</u> functions. So, keep that
 <br>[16] J. P. Papa, D. R. Pereira, A. J. Baldassin and X.-S. Yang. On the harmony search using quaternions. Proceedings of the 7th International IAPR TC3 Workshop on Artificial Neural Networks in Pattern Recognition, pp. 126-137 (2016). 
 <br>[17] Y.H. Shi. An Optimization Algorithm Based on Brainstorming Process. International Journal of Swarm Intelligence Research (2011). 
 <br>[18] M. Yazdani and F. Jolai. Lion optimization algorithm (LOA): a nature-inspired metaheuristic algorithm. Journal of Computational Design and Engineering, vol. 3, n. 1, pp 24-36 (2016).
-<br>[19]
+<br>[19] D. Goldberg. Genetic Algorithms in Search, Optimization and Machine Learning (1989).
