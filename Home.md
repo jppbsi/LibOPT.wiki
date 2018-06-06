@@ -20,6 +20,7 @@ LibOPT is an optimization library developed in C language for the development of
   * Brain Storm Optimization [17]
   * Lion Optimization Algorithm [18]
   * Genetic Algorithm [19]
+  * Backtracking Search Optimization Algorithm [20]
 
 * Quaternion-based
 
@@ -49,3 +50,5 @@ Just a quick reminder: LibOPT aims at <u>minimizing</u> functions. So, keep that
 <br>[17] Y.H. Shi. An Optimization Algorithm Based on Brainstorming Process. International Journal of Swarm Intelligence Research (2011). 
 <br>[18] M. Yazdani and F. Jolai. Lion optimization algorithm (LOA): a nature-inspired metaheuristic algorithm. Journal of Computational Design and Engineering, vol. 3, n. 1, pp 24-36 (2016).
 <br>[19] D. Goldberg. Genetic Algorithms in Search, Optimization and Machine Learning (1989).
+<br>[20] p. Civicioglu. Backtracking Search Optimization Algorithm for numerical
+optimization problems. Applied Mathematics and Computation, vol. 219, n. 15, pp 8121--8144 (2013).
