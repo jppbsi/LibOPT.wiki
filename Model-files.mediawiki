@@ -164,6 +164,7 @@ One can notice that LOA demands the following parameters: sex rate (probability 
 -30 30 # <LB> <UB> x[0]
 -30 30 # <LB> <UB> x[1]
 </source>
+In this example, the parameter mix rate controls the number of elements of individuals that will mutate in a trial population. Similarly, F controls the amplitude of the search-direction matrix.
 <br><br>
 </ol>
 
