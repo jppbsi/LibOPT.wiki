@@ -166,6 +166,15 @@ One can notice that LOA demands the following parameters: sex rate (probability 
 </source>
 In this example, the parameter mix rate controls the number of elements of individuals that will mutate in a trial population. Similarly, F controls the amplitude of the search-direction matrix.
 <br><br>
+<li>'''Adaptive Differential Evolution with Optional External Archive (JADE)'''. Suppose the following model file:</li>
+<source lang="c" line>
+10 2 10 # <n_particles> <dimension> <max_iterations>
+0.1 0.05 # <c> <p>
+-30 30 # <LB> <UB> x[0]
+-30 30 # <LB> <UB> x[1]
+</source>
+In this example the parameter c stands for the rate of parameter adaptation, while p determines the greediness of the mutation strategy.
+<br><br>
 </ol>
 
 
