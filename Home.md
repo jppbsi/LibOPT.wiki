@@ -22,6 +22,7 @@ LibOPT is an optimization library developed in C language for the development of
   * Genetic Algorithm [19]
   * Backtracking Search Optimization Algorithm [20]
   * JADE: Adaptive Differential Evolution with Optional External Archive [21]
+  * Artificial Butterfly Optimization [22]
 
 * Quaternion-based
 
@@ -54,3 +55,4 @@ Just a quick reminder: LibOPT aims at <u>minimizing</u> functions. So, keep that
 <br>[20] P. Civicioglu. Backtracking Search Optimization Algorithm for numerical
 optimization problems. Applied Mathematics and Computation, vol. 219, n. 15, pp 8121--8144 (2013).
 <br>[21] J. Zhang, A. C. Sanderson. JADE: adaptive differential evolution with optional external archive. IEEE Transactions on evolutionary computation, vol. 13, n. 5, pp 945--958 (2009).
+<br>[22]Qi, X. and Zhu, Y. and Zhang, H. A New Meta-Heuristic Butterfly-inspired Algorithm. Journal of Computational Science, vol. 23, n. 1, pp 226--239 (2017).
