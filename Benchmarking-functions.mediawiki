@@ -85,7 +85,7 @@ LibOPT implements the following benchmarking functions:
 * '''4th Schaffer''': minimum at f(x*) = 0.292438 at x* = (0, +-1.253028) or (+-1.253028, 0) within domain [-100,100].
 * '''Schmidt Vetters''': minimum at f(x*) = 3 at x* = (0.78547, 0.78547, 0.78547) within domain [0,10].
 * '''Schumer Steiglitz''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-100,100].
-* '''Schewefel''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-100,100].
+* '''Schwefel''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-100,100].
 * '''Sphere''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [0,10].
 * '''Streched V Sine Wave''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [0,10].
 * '''Sum of Different Powers''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-1,1].
