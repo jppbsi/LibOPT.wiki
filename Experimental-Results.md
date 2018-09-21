@@ -8,10 +8,10 @@ The tests were performed considering:
  * _Population Size: 100;_
  * _Benchmarking Functions: 10._
 
-The results were shown using the pattern _(Mean Result, Mean Standard Deviation)_.
+The results were shown using the pattern _(Mean Result, Standard Deviation)_.
 
 
-<details><summary>Table 1: Results concerning Csendes (<i>f</i><sub>1</sub>) function.</summary><p>  
+<details><summary>Table 1: Results concerning Csendes (<i>f</i><sub>1</sub>) function.</summary><p>
 
 | Technique | 10D | 25D | 50D | 100D |
 |-----------|-----|-----|-----|------|
@@ -40,10 +40,11 @@ The results were shown using the pattern _(Mean Result, Mean Standard Deviation)
 | PSO | (0.00e+00, 0.00e+00) | (0.00e+00, 0.00e+00) | (1.00e-06, 2.00e-06) | (0.00e+00, 0.00e+00) |
 | QPSO | (0.00e+00, 0.00e+00) | (0.00e+00, 0.00e+00) | (0.00e+00, 0.00e+00) | (1.00e-06, 2.00e-06) |
 | OPSO | (0.00e+00, 0.00e+00) | (0.00e+00, 0.00e+00) | (0.00e+00, 0.00e+00) | (1.00e-06, 3.00e-06) |
+| SA | (0.00E+00, 0.00E+00) | (0.00E+00, 0.00E+00) | (0.00E+00, 0.00E+00) | (0.00E+00, 0.00E+00) |
 
 </p></details>
 
-<details><summary>Table 2: Results concerning Levy (<i>f</i><sub>2</sub>) function.</summary><p>  
+<details><summary>Table 2: Results concerning Levy (<i>f</i><sub>2</sub>) function.</summary><p>
 
 | Technique | 10D | 25D | 50D | 100D |
 |-----------|-----|-----|-----|------|
@@ -72,10 +73,11 @@ The results were shown using the pattern _(Mean Result, Mean Standard Deviation)
 | PSO | (6.71e-02, 1.34e-01) | (9.74e-01, 1.95e+00) | (7.13e+00, 1.43e+01) | (2.49e+00, 4.98e+00) |
 | QPSO | (1.58e-01, 3.17e-01) | (5.11e-02, 1.02e-01) | (7.67e-01, 1.53e+00) | (1.10e+00, 2.20e+00) |
 | OPSO | (2.24e-02, 4.48e-02) | (2.59e-01, 5.17e-01) | (2.45e-01, 4.90e-01) | (8.02e-01, 1.60e+00) |
+| SA | (6.22E-03, 1.72E-03) | (5.05E-02, 4.40E-03) | (1.48E-01, 8.69E-03) | (3.68E-01, 1.05E-02) |
 
 </p></details>
 
-<details><summary>Table 3: Results concerning Quartic (<i>f</i><sub>3</sub>) function.</summary><p>  
+<details><summary>Table 3: Results concerning Quartic (<i>f</i><sub>3</sub>) function.</summary><p>
 
 | Technique | 10D | 25D | 50D | 100D |
 |-----------|-----|-----|-----|------|
@@ -104,10 +106,12 @@ The results were shown using the pattern _(Mean Result, Mean Standard Deviation)
 | PSO | (7.02e-04, 1.40e-03) | (7.59e-03, 1.52e-02) | (1.89e-01, 3.77e-01) | (4.89e-01, 9.79e-01) |
 | QPSO | (4.22e-04, 8.44e-04) | (2.24e-03, 4.48e-03) | (3.21e-02, 6.43e-02) | (7.97e-02, 1.59e-01) |
 | OPSO | (6.00e-05, 1.20e-04) | (9.19e-04, 1.84e-03) | (2.07e-02, 4.14e-02) | (4.59e-02, 9.19e-02) |
+| SA | (1.21E-05, 7.28E-06) | (2.58E-05, 6.35E-06) | (7.93E-05, 1.03E-05) | (2.94E-04, 2.16E-05) |
+
 
 </p></details>
 
-<details><summary>Table 4: Results concerning Rastrigin (<i>f</i><sub>4</sub>) function.</summary><p>  
+<details><summary>Table 4: Results concerning Rastrigin (<i>f</i><sub>4</sub>) function.</summary><p>
 
 | Technique | 10D | 25D | 50D | 100D |
 |-----------|-----|-----|-----|------|
@@ -136,10 +140,12 @@ The results were shown using the pattern _(Mean Result, Mean Standard Deviation)
 | PSO | (3.98e+00, 7.96e+00) | (1.55e+01, 3.09e+01) | (4.23e+01, 8.46e+01) | (7.82e+01, 1.56e+02) |
 | QPSO | (2.98e+00, 5.97e+00) | (1.12e+01, 2.24e+01) | (1.66e+01, 3.33e+01) | (4.78e+01, 9.55e+01) |
 | OPSO | (9.95e-01, 1.99e+00) | (1.11e+01, 2.22e+01) | (1.15e+01, 2.30e+01) | (4.09e+01, 8.18e+01) |
+| SA | (6.50E-01, 1.34E-01) | (4.99E+00, 4.53E-01) | (1.50E+01, 7.71E-01) | (3.99E+01, 8.80E-01) |
+
 
 </p></details>
 
-<details><summary>Table 5: Results concerning Rosenbrock (<i>f</i><sub>5</sub>) function.</summary><p>  
+<details><summary>Table 5: Results concerning Rosenbrock (<i>f</i><sub>5</sub>) function.</summary><p>
 
 | Technique | 10D | 25D | 50D | 100D |
 |-----------|-----|-----|-----|------|
@@ -168,10 +174,12 @@ The results were shown using the pattern _(Mean Result, Mean Standard Deviation)
 | PSO | (2.07e+00, 4.14e+00) | (6.07e+01, 1.21e+02) | (3.28e+02, 6.57e+02) | (1.29e+03, 2.58e+03) |
 | QPSO | (1.42e+00, 2.84e+00) | (1.85e+01, 3.70e+01) | (2.49e+02, 4.99e+02) | (1.89e+03, 3.78e+03) |
 | OPSO | (6.45e-01, 1.29e+00) | (2.18e+01, 4.36e+01) | (4.52e+02, 9.05e+02) | (3.02e+02, 6.04e+02) |
+| SA | (8.45E+00, 2.49E+00) | (7.78E+01, 4.90E+00) | (2.19E+02, 8.31E+00) | (5.36E+02, 1.03E+01) |
+
 
 </p></details>
 
-<details><summary>Table 6: Results concerning Salomon (<i>f</i><sub>6</sub>) function.</summary><p>  
+<details><summary>Table 6: Results concerning Salomon (<i>f</i><sub>6</sub>) function.</summary><p>
 
 | Technique | 10D | 25D | 50D | 100D |
 |-----------|-----|-----|-----|------|
@@ -200,10 +208,12 @@ The results were shown using the pattern _(Mean Result, Mean Standard Deviation)
 | PSO | (1.50e-01, 3.00e-01) | (1.10e+00, 2.20e+00) | (1.15e+00, 2.30e+00) | (2.65e+00, 5.30e+00) |
 | QPSO | (7.50e-02, 1.50e-01) | (6.75e-01, 1.35e+00) | (8.75e-01, 1.75e+00) | (1.70e+00, 3.40e+00) |
 | OPSO | (1.00e-01, 2.00e-01) | (3.00e-01, 6.00e-01) | (7.50e-01, 1.50e+00) | (1.12e+00, 2.25e+00) |
+| SA | (1.80E-01, 3.71E-02) | (3.83E-01, 3.07E-02) | (6.00E-01, 1.12E-04) | (9.09E-01, 1.43E-02) |
+
 
 </p></details>
 
-<details><summary>Table 7: Results concerning Schewefel (<i>f</i><sub>7</sub>) function.</summary><p>  
+<details><summary>Table 7: Results concerning Schewefel (<i>f</i><sub>7</sub>) function.</summary><p>
 
 | Technique | 10D | 25D | 50D | 100D |
 |-----------|-----|-----|-----|------|
@@ -232,10 +242,12 @@ The results were shown using the pattern _(Mean Result, Mean Standard Deviation)
 | PSO | (0.00e+00, 0.00e+00) | (1.16e+00, 2.33e+00) | (1.02e+00, 2.05e+00) | (2.09e-03, 4.18e-03) |
 | QPSO | (0.00e+00, 0.00e+00) | (2.33e+00, 4.65e+00) | (1.49e+02, 2.97e+02) | (7.54e+03, 1.51e+04) |
 | OPSO | (0.00e+00, 0.00e+00) | (2.17e-02, 4.33e-02) | (4.71e+01, 9.41e+01) | (7.87e+02, 1.57e+03) |
+| SA | (1.49E+00, 4.13E-01) | (5.63E+01, 8.06E+00) | (3.98E+02, 3.93E+01) | (2.25E+03, 9.96E+01) |
+
 
 </p></details>
 
-<details><summary>Table 8: Results concerning Sphere (<i>f</i><sub>8</sub>) function.</summary><p>  
+<details><summary>Table 8: Results concerning Sphere (<i>f</i><sub>8</sub>) function.</summary><p>
 
 | Technique | 10D | 25D | 50D | 100D |
 |-----------|-----|-----|-----|------|
@@ -263,10 +275,12 @@ The results were shown using the pattern _(Mean Result, Mean Standard Deviation)
 | OGP | (0.00e+00, 0.00e+00) | (0.00e+00, 0.00e+00) | (0.00e+00, 0.00e+00) | (0.00e+00, 0.00e+00) |
 | PSO | (0.00e+00, 0.00e+00) | (1.07e-02, 1.09e-02) | (3.23e-02, 6.50e-02) | (9.20e-05, 1.20e-04) |
 | QPSO | (1.00e-06, 4.00e-06) | (1.35e-02, 1.25e-02) | (2.77e-01, 1.53e-01) | (7.46e-01, 3.17e-01) |
+| SA | (1.22E-02, 2.69E-03) | (9.67E-02, 1.22E-02) | (2.96E-01, 1.76E-02) | (7.68E-01, 1.94E-02) |
+
 
 </p></details>
 
-<details><summary>Table 9: Results concerning Xin-She1 (<i>f</i><sub>9</sub>) function.</summary><p>  
+<details><summary>Table 9: Results concerning Xin-She1 (<i>f</i><sub>9</sub>) function.</summary><p>
 
 | Technique | 10D | 25D | 50D | 100D |
 |-----------|-----|-----|-----|------|
@@ -295,10 +309,11 @@ The results were shown using the pattern _(Mean Result, Mean Standard Deviation)
 | PSO | (1.10e-05, 2.10e-05) | (6.08e-03, 1.22e-02) | (1.53e-01, 3.07e-01) | (7.01e+09, 1.40e+10) |
 | QPSO | (4.10e-05, 8.20e-05) | (1.02e-03, 2.03e-03) | (2.21e-03, 4.42e-03) | (3.49e-03, 6.98e-03) |
 | OPSO | (1.30e-05, 2.50e-05) | (1.22e-04, 2.44e-04) | (1.27e-04, 2.54e-04) | (1.91e-04, 3.82e-04) |
+| SA | (1.23E-05, 5.20E-06) | (7.07E-06, 4.02E-06) | (4.63E-06, 2.39E-06) | (3.04E-06, 1.08E-06) |
 
 </p></details>
 
-<details><summary>Table 10: Results concerning Zakharov (<i>f</i><sub>10</sub>) function.</summary><p>  
+<details><summary>Table 10: Results concerning Zakharov (<i>f</i><sub>10</sub>) function.</summary><p>
 
 | Technique | 10D | 25D | 50D | 100D |
 |-----------|-----|-----|-----|------|
@@ -326,6 +341,6 @@ The results were shown using the pattern _(Mean Result, Mean Standard Deviation)
 | OGP | (0.00e+00, 0.00e+00) | (0.00e+00, 0.00e+00) | (0.00e+00, 0.00e+00) | (0.00e+00, 0.00e+00) |
 | PSO | (0.00e+00, 0.00e+00) | (4.79e+01, 9.57e+01) | (2.92e+02, 5.84e+02) | (9.44e+02, 1.89e+03) |
 | QPSO | (1.62e+01, 3.23e+01) | (4.84e+05, 9.68e+05) | (1.80e+02, 3.61e+02) | (5.93e+02, 1.19e+03) |
+| SA | (3.02E-03, 7.70E-04) | (2.10E-02, 2.35E-03) | (6.73E-02, 7.68E-03) |
 
 </p></details>
-
