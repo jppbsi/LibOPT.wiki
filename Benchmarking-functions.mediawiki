@@ -31,6 +31,7 @@ LibOPT implements the following benchmarking functions:
 * '''Chichinadze''': minimum at f(x*) = -43.3159 at x* = (5.90133, 0.5) within domain [-30,30].
 * '''Chung Reynolds''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-100,100].
 * '''Colville''': minimum at f(x*) = 0 at x* = (1, 1, 1, 1) within domain [-10,10].
+* '''Cosine's Mixture''': minimum at f(x*) = 0.2 at x* = (0, 0), f(x*) = 0.4 at x* = (0, 0, 0, 0) and so on, within domain [-1,1].
 * '''Cross-in-Tray''': minimum at f(x*) = -2.06261 at x* = (1.3494, -1.3494), (1.3494, 1.3494), (-1.3494, 1.3494) or (-1.3494, -1.3494) within domain [-10,10].
 * '''Csendes''': minimum at f(x*) = 0 at x* = (0, ..., 0) within domain [-1,1].
 * '''Cube''': minimum at f(x*) = 0 at x* = (-1, 1) within domain [-10,10].
