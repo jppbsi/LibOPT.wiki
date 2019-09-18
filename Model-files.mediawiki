@@ -177,7 +177,7 @@ In this example the parameter c stands for the rate of parameter adaptation, whi
 <br><br>
 <li>'''Artificial Butterfly Optimization (ABO)'''. Suppose the following model file:</li>
 <source lang="c" line>
-10 2 10 # <n_particles> <dimension> <max_iterations>
+10 2 10 # <n_butterflies> <dimension> <max_iterations>
 0.2 0.05 # <ratio_e> <step_e>
 -30 30 # <LB> <UB> x[0]
 -30 30 # <LB> <UB> x[1]
