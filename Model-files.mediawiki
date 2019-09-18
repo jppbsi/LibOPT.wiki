@@ -175,6 +175,15 @@ In this example, the parameter mix rate controls the number of elements of indiv
 </source>
 In this example the parameter c stands for the rate of parameter adaptation, while p determines the greediness of the mutation strategy.
 <br><br>
+<li>'''Artificial Butterfly Optimization (ABO)'''. Suppose the following model file:</li>
+<source lang="c" line>
+10 2 10 # <n_particles> <dimension> <max_iterations>
+0.2 0.05 # <ratio_e> <step_e>
+-30 30 # <LB> <UB> x[0]
+-30 30 # <LB> <UB> x[1]
+</source>
+In this example the parameter ratio_e controls the proportion of sunspot butterflies, while step_e controls the flight distance.
+<br><br>
 </ol>
 
 
