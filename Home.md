@@ -25,6 +25,7 @@ LibOPT is an optimization library developed in C language for the development of
   * Artificial Butterfly Optimization [22]
   * Simulated Annealing [23]
   * Differential Evolution [24]
+  * Cartesian Genetic Programming [25]
 
 * Quaternion-based
 
@@ -60,3 +61,4 @@ optimization problems. Applied Mathematics and Computation, vol. 219, n. 15, pp 
 <br>[22] Qi, X. and Zhu, Y. and Zhang, H. A New Meta-Heuristic Butterfly-inspired Algorithm. Journal of Computational Science, vol. 23, n. 1, pp 226--239 (2017).
 <br>[23] S. Kirkpatrick; C. D. Gelatt; M. P. Vecchi. Optimization by Simulated Annealing. Science, New Series, Vol. 220, No. 4598. (May 13, 1983), pp. 671-680.
 <br>[24]
+<br>[25] Julian F Miller and Stephen L Smith.  Redundancy and computational efficiency in cartesian genetic programming. IEEE Transactions on Evolutionary Computation, 10(2):167–174, 2006.
