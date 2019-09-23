@@ -184,6 +184,16 @@ In this example the parameter c stands for the rate of parameter adaptation, whi
 </source>
 In this example the parameter ratio_e controls the proportion of sunspot butterflies, while step_e controls the flight distance.
 <br><br>
+<li>'''Cartesian Genetic Programming(CGP)'''. Suppose we have the following model file:</li>
+<source lang="c" line>
+10 2 10 # <n_particles> <dimension> <max_iterations>
+5 100 1 500 # <n_rows> <n_collumns> <levels_back> <n_input_values>
+0.3 # <probability_of_mutation>
+-5.12 5.12 # <LB> <UB> x[0]
+-5.12 5.12 # <LB> <UB> x[1]
+</source>
+CGP demands the following parameters: number of rows of the graph and the number of collumns of the graph. levels_back stands for how far a node can be from another node (collumn wise) for it to become the node's input and n_input_values indicates the number of random values used to feed the graph. And on the next line, we define the mutation probability.
+<br><br>The last two lines aim at setting up the range of each decision variable. Since we have two dimensions in the example, each line stands for one variable, say x[0] and later x[1].
 </ol>
 
 
