@@ -60,5 +60,5 @@ optimization problems. Applied Mathematics and Computation, vol. 219, n. 15, pp 
 <br>[21] J. Zhang, A. C. Sanderson. JADE: adaptive differential evolution with optional external archive. IEEE Transactions on evolutionary computation, vol. 13, n. 5, pp 945--958 (2009).
 <br>[22] Qi, X. and Zhu, Y. and Zhang, H. A New Meta-Heuristic Butterfly-inspired Algorithm. Journal of Computational Science, vol. 23, n. 1, pp 226--239 (2017).
 <br>[23] S. Kirkpatrick; C. D. Gelatt; M. P. Vecchi. Optimization by Simulated Annealing. Science, New Series, Vol. 220, No. 4598. (May 13, 1983), pp. 671-680.
-<br>[24]
+<br>[24] R. Storn and K. Price. Differential evolution – a simple and efficient heuristic for global optimization over continuous spaces. Journal of Global Optimization, 11(4):341–359, 1997.
 <br>[25] Julian F Miller and Stephen L Smith.  Redundancy and computational efficiency in cartesian genetic programming. IEEE Transactions on Evolutionary Computation, 10(2):167–174, 2006.
