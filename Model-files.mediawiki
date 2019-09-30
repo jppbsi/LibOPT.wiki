@@ -194,6 +194,16 @@ In this example the parameter ratio_e controls the proportion of sunspot butterf
 </source>
 CGP demands the following parameters: number of rows of the graph and the number of collumns of the graph. levels_back stands for how far a node can be from another node (collumn wise) for it to become the node's input and n_input_values indicates the number of random values used to feed the graph. And on the next line, we define the mutation probability.
 <br><br>The last two lines aim at setting up the range of each decision variable. Since we have two dimensions in the example, each line stands for one variable, say x[0] and later x[1].
+<li>'''Differential Evolution (DE)'''. Suppose we have the following model file:</li>
+<source lang="c" line>
+10 2 10 # <n_particles> <dimension> <max_iterations>
+0.8 0.7 # <mutation_factor> <cross_probability>
+-5.12 5.12 # <LB> <UB> x[0]
+-5.12 5.12 # <LB> <UB> x[1]
+</source>
+As aforementioned, the first line contains three ''integers'': number of agents (particles), number of decision variables (dimension) and number of iterations. <u>Notice everything right after the caracter # is considering a comment, thus not taking into account by the parser.</u>
+<br><br> The next line configure DE parameters ''mutation_factor'' and ''cross_probability''.
+<br><br>The last two lines aim at setting up the range of each decision variable. Since we have two dimensions in the example, each line stands for one variable, say x[0] and later x[1].<br><br>
 </ol>
 
 
